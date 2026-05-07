@@ -1,0 +1,1001 @@
+customer_tier,visit_purpose,room_type,payment_method,snack_drink_ordered,staff_member_name,branch_location,hourly_rate,total_duration,total_spent,check_in_timestamp,check_out_timestamp
+Silver,Study,VIP,Mobile Payment,Coffee,Olva,Suburbia,45.98,22,229.12,1/30/2022,5/25/2022
+Bronze,Study,Private,Mobile Payment,Coffee,Viviene,Suburbia,31.96,94,66.51,3/30/2022,5/10/2022
+Gold,Gaming,Private,Mobile Payment,Chips,Leoline,Downtown,40.65,235,373.14,1/13/2022,4/13/2022
+Gold,Gaming,Open Booth,Mobile Payment,Chips,Thadeus,Downtown,13.79,111,34.88,12/14/2022,1/30/2022
+Silver,Gaming,Private,Credit Card,Tea,Ekaterina,Uptown,15.37,146,244.53,5/11/2022,2/4/2022
+Bronze,Study,Open Booth,Cash,Tea,Ferd,Uptown,40.18,122,424.17,12/15/2022,5/11/2022
+Bronze,Study,Open Booth,Credit Card,Tea,Baryram,Uptown,10.46,15,479.93,8/18/2022,2/23/2022
+Silver,Gaming,VIP,Cash,Chips,Jan,Uptown,5.28,129,457.3,11/13/2022,10/31/2022
+Gold,Manga,Open Booth,Credit Card,Coffee,Anthony,Downtown,16.0,133,11.92,3/26/2022,9/24/2022
+Gold,Manga,VIP,Mobile Payment,Tea,Heywood,Uptown,47.63,187,53.39,5/1/2022,12/21/2022
+Bronze,Study,VIP,Cash,Coffee,Raleigh,Uptown,34.93,228,142.04,1/21/2022,9/27/2022
+Silver,Manga,Private,Credit Card,Soda,Bobbye,Suburbia,46.37,78,123.22,3/19/2022,12/13/2022
+Gold,Study,VIP,Cash,Chips,Franky,Suburbia,29.83,51,298.27,12/21/2022,12/22/2022
+Gold,Study,Open Booth,Cash,Coffee,Ginnifer,Suburbia,10.98,42,79.49,8/26/2022,2/8/2022
+Bronze,Manga,Open Booth,Cash,Chips,Milena,Suburbia,25.67,123,106.26,8/24/2022,12/27/2022
+Silver,Gaming,VIP,Mobile Payment,Tea,Addy,Suburbia,49.67,102,467.33,2/3/2022,5/31/2022
+Silver,Study,Private,Credit Card,Soda,Elga,Downtown,43.66,226,294.34,11/27/2022,7/27/2022
+Gold,Gaming,Private,Mobile Payment,Tea,Amara,Uptown,37.11,235,451.69,4/29/2022,3/27/2022
+Bronze,Gaming,Open Booth,Cash,Soda,Brandise,Suburbia,27.38,100,357.09,5/4/2022,12/23/2022
+Gold,Manga,Private,Cash,Coffee,Phebe,Suburbia,39.61,21,268.98,8/31/2022,6/17/2022
+Gold,Study,VIP,Credit Card,Tea,Catarina,Uptown,45.95,49,361.8,8/3/2022,1/2/2022
+Bronze,Manga,VIP,Cash,Tea,Shara,Uptown,49.45,211,476.29,8/26/2022,10/8/2022
+Gold,Gaming,VIP,Mobile Payment,Tea,Estella,Suburbia,29.52,112,366.88,12/12/2022,4/11/2022
+Bronze,Study,Private,Credit Card,Coffee,Katherina,Uptown,49.18,129,254.49,7/28/2022,5/28/2022
+Gold,Gaming,Open Booth,Credit Card,Coffee,Stella,Downtown,16.6,75,461.66,1/2/2022,7/4/2022
+Silver,Gaming,Private,Cash,Soda,Rhett,Suburbia,27.19,107,302.36,5/20/2022,2/3/2022
+Bronze,Manga,Private,Credit Card,Soda,Bert,Downtown,47.97,178,396.42,6/14/2022,5/11/2022
+Bronze,Manga,VIP,Cash,Chips,Jared,Downtown,40.22,17,463.15,9/27/2022,7/26/2022
+Silver,Manga,VIP,Credit Card,Soda,Wini,Downtown,45.65,42,284.23,6/7/2022,9/27/2022
+Bronze,Gaming,Open Booth,Cash,Chips,Osborn,Uptown,16.31,128,365.36,4/3/2022,2/6/2022
+Silver,Gaming,VIP,Mobile Payment,Coffee,Ainslee,Downtown,41.88,168,220.62,2/27/2022,12/3/2022
+Bronze,Study,Private,Credit Card,Soda,Jory,Uptown,38.16,186,437.54,4/15/2022,12/16/2022
+Gold,Gaming,VIP,Mobile Payment,Soda,Vanni,Suburbia,18.85,111,305.95,9/29/2022,7/29/2022
+Silver,Gaming,Open Booth,Cash,Coffee,Elia,Uptown,15.25,111,274.27,4/27/2022,9/27/2022
+Bronze,Manga,Open Booth,Mobile Payment,Soda,Elna,Uptown,49.54,126,211.47,8/8/2022,11/13/2022
+Bronze,Gaming,Open Booth,Credit Card,Soda,Olivier,Suburbia,11.58,191,469.96,2/28/2022,11/14/2022
+Gold,Study,VIP,Mobile Payment,Coffee,Neysa,Uptown,32.54,40,334.3,1/7/2022,8/17/2022
+Silver,Manga,Private,Cash,Soda,Opalina,Downtown,15.97,179,51.2,3/3/2022,11/6/2022
+Bronze,Study,VIP,Cash,Chips,Emylee,Downtown,25.7,21,467.5,6/15/2022,7/15/2022
+Gold,Manga,Open Booth,Credit Card,Coffee,Rachael,Uptown,23.58,107,38.54,1/25/2022,8/15/2022
+Silver,Manga,Open Booth,Cash,Tea,Vite,Downtown,31.22,105,394.35,11/9/2022,11/10/2022
+Bronze,Manga,Open Booth,Cash,Chips,Benjy,Suburbia,31.81,164,470.62,6/1/2022,10/5/2022
+Gold,Study,Private,Credit Card,Tea,Arnold,Downtown,29.57,96,127.72,9/11/2022,10/17/2022
+Silver,Gaming,Open Booth,Cash,Chips,Sam,Uptown,47.95,109,156.69,3/14/2022,5/6/2022
+Silver,Manga,Open Booth,Mobile Payment,Coffee,Kelby,Downtown,41.66,114,26.77,10/7/2022,12/11/2022
+Gold,Manga,Open Booth,Cash,Tea,Mariel,Downtown,22.17,192,59.27,6/28/2022,3/13/2022
+Bronze,Study,Open Booth,Credit Card,Tea,Ernie,Downtown,10.81,133,156.74,5/18/2022,9/30/2022
+Bronze,Gaming,Private,Cash,Tea,Trixi,Uptown,10.55,94,407.3,7/1/2022,8/29/2022
+Bronze,Manga,Private,Cash,Chips,Helli,Uptown,14.99,135,31.45,1/15/2022,12/21/2022
+Gold,Manga,Open Booth,Mobile Payment,Soda,Cart,Uptown,31.96,153,380.05,3/23/2022,9/15/2022
+Gold,Study,Open Booth,Mobile Payment,Soda,Saba,Suburbia,42.28,126,1.1,5/8/2022,6/7/2022
+Bronze,Gaming,VIP,Credit Card,Chips,Royal,Downtown,15.72,31,198.07,8/27/2022,1/13/2022
+Gold,Gaming,VIP,Cash,Tea,Cassandra,Suburbia,23.43,15,128.53,4/19/2022,2/14/2022
+Bronze,Manga,Open Booth,Cash,Coffee,Lura,Downtown,10.7,213,248.41,2/27/2022,10/7/2022
+Gold,Manga,Open Booth,Cash,Coffee,Abra,Uptown,30.28,38,210.11,9/12/2022,7/22/2022
+Gold,Study,Private,Cash,Soda,Parke,Suburbia,16.15,198,36.0,8/25/2022,12/29/2022
+Gold,Study,Open Booth,Mobile Payment,Tea,Gaylord,Downtown,37.43,222,330.53,3/13/2022,3/27/2022
+Silver,Study,Open Booth,Credit Card,Chips,Pierson,Suburbia,17.54,235,353.9,1/11/2022,8/19/2022
+Gold,Manga,Private,Cash,Chips,Andrew,Uptown,31.89,79,352.04,1/31/2022,5/22/2022
+Bronze,Gaming,Open Booth,Mobile Payment,Soda,Candide,Suburbia,49.39,174,210.08,6/20/2022,11/3/2022
+Silver,Gaming,Open Booth,Cash,Tea,Brandon,Uptown,23.75,224,31.22,11/16/2022,2/24/2022
+Bronze,Study,Open Booth,Credit Card,Chips,Bernice,Uptown,27.64,133,315.9,10/30/2022,5/24/2022
+Bronze,Study,Private,Credit Card,Soda,Smitty,Uptown,47.01,143,291.09,7/23/2022,8/5/2022
+Silver,Study,VIP,Mobile Payment,Tea,Donavon,Suburbia,48.89,202,219.64,10/24/2022,12/1/2022
+Bronze,Gaming,Private,Mobile Payment,Chips,Oates,Downtown,10.88,19,34.78,6/25/2022,3/7/2022
+Silver,Study,VIP,Cash,Chips,Sarita,Suburbia,15.53,107,109.62,4/8/2022,12/11/2022
+Bronze,Study,Open Booth,Cash,Soda,Wake,Suburbia,14.3,169,408.65,12/17/2022,9/11/2022
+Bronze,Study,Private,Cash,Chips,Reube,Downtown,38.8,82,174.81,7/24/2022,1/3/2022
+Bronze,Gaming,Private,Cash,Chips,Tamiko,Downtown,25.37,90,476.12,9/12/2022,5/9/2022
+Gold,Manga,Open Booth,Cash,Coffee,Desdemona,Downtown,14.76,162,487.75,4/14/2022,9/17/2022
+Bronze,Gaming,Private,Mobile Payment,Soda,Waldo,Downtown,45.8,116,367.07,11/22/2022,4/24/2022
+Gold,Manga,VIP,Cash,Coffee,Fredric,Uptown,49.22,176,105.5,7/5/2022,12/4/2022
+Silver,Manga,Open Booth,Cash,Tea,Josepha,Downtown,34.27,92,80.74,7/8/2022,3/15/2022
+Gold,Gaming,Private,Cash,Coffee,Jermaine,Downtown,33.29,136,265.89,10/3/2022,11/18/2022
+Silver,Gaming,VIP,Cash,Soda,Kaela,Suburbia,31.34,180,183.09,12/9/2022,2/13/2022
+Bronze,Gaming,VIP,Mobile Payment,Coffee,Virginie,Uptown,49.8,145,226.22,7/30/2022,1/30/2022
+Bronze,Gaming,VIP,Mobile Payment,Soda,Tremain,Suburbia,18.61,135,243.04,5/7/2022,2/13/2022
+Gold,Manga,VIP,Cash,Chips,Hy,Downtown,48.67,91,380.75,3/29/2022,8/16/2022
+Bronze,Study,VIP,Cash,Coffee,Conrad,Suburbia,21.22,227,464.37,4/18/2022,2/21/2022
+Gold,Gaming,Private,Cash,Chips,Emelita,Uptown,36.82,41,258.74,5/22/2022,5/27/2022
+Bronze,Manga,Private,Cash,Coffee,Angelita,Suburbia,22.47,145,3.17,1/16/2022,4/18/2022
+Gold,Study,VIP,Cash,Soda,Rudd,Uptown,10.35,52,250.78,4/8/2022,6/12/2022
+Gold,Gaming,Private,Cash,Tea,Liuka,Suburbia,12.31,192,499.68,12/17/2022,8/31/2022
+Bronze,Gaming,Private,Cash,Chips,Holden,Suburbia,44.54,225,185.11,10/21/2022,6/17/2022
+Bronze,Gaming,VIP,Cash,Soda,Danya,Downtown,34.33,105,262.13,10/12/2022,11/1/2022
+Silver,Gaming,VIP,Cash,Tea,Ferdinand,Downtown,8.07,15,407.69,1/1/2022,12/22/2022
+Gold,Gaming,Open Booth,Credit Card,Soda,Loise,Suburbia,7.64,172,112.52,8/30/2022,12/26/2022
+Gold,Gaming,VIP,Credit Card,Tea,Albrecht,Downtown,21.7,125,204.85,3/17/2022,8/17/2022
+Gold,Study,VIP,Credit Card,Tea,Esdras,Uptown,29.56,80,10.63,2/22/2022,8/29/2022
+Bronze,Study,Private,Cash,Tea,Pamella,Suburbia,47.35,144,488.46,11/24/2022,12/22/2022
+Gold,Manga,Open Booth,Credit Card,Soda,Maddy,Uptown,7.26,130,331.92,6/13/2022,4/14/2022
+Silver,Manga,VIP,Mobile Payment,Soda,Zebulon,Uptown,13.45,99,425.22,6/15/2022,12/30/2022
+Gold,Gaming,VIP,Cash,Soda,Jeniffer,Uptown,45.57,54,400.01,6/17/2022,11/23/2022
+Silver,Gaming,Open Booth,Credit Card,Soda,Dennet,Downtown,6.3,129,407.61,5/30/2022,3/7/2022
+Gold,Manga,VIP,Credit Card,Tea,Delinda,Downtown,44.21,83,107.16,9/14/2022,3/11/2022
+Bronze,Gaming,Open Booth,Mobile Payment,Soda,Huntlee,Downtown,9.57,45,198.12,12/11/2022,1/26/2022
+Gold,Manga,VIP,Credit Card,Chips,Florance,Downtown,10.59,235,366.93,7/20/2022,9/26/2022
+Bronze,Study,Private,Credit Card,Soda,Hesther,Uptown,21.44,222,317.73,1/17/2022,1/6/2022
+Silver,Manga,Open Booth,Mobile Payment,Coffee,Ardelis,Suburbia,32.01,169,408.99,9/24/2022,11/5/2022
+Gold,Gaming,Open Booth,Cash,Chips,Silvana,Uptown,15.31,52,46.48,9/26/2022,8/18/2022
+Gold,Study,VIP,Mobile Payment,Coffee,Dorri,Suburbia,35.98,50,154.11,2/2/2022,10/17/2022
+Bronze,Gaming,VIP,Credit Card,Soda,Simon,Uptown,41.87,52,65.88,1/6/2022,4/24/2022
+Gold,Gaming,Open Booth,Mobile Payment,Chips,Terese,Uptown,19.39,188,50.83,11/23/2022,6/9/2022
+Silver,Manga,Private,Credit Card,Coffee,Torr,Downtown,11.09,83,223.02,4/17/2022,3/20/2022
+Silver,Gaming,Private,Cash,Soda,Olympie,Downtown,36.58,207,286.67,8/26/2022,2/27/2022
+Gold,Study,VIP,Cash,Coffee,Ricardo,Suburbia,46.34,15,481.61,4/8/2022,10/14/2022
+Gold,Study,Open Booth,Cash,Soda,Herby,Suburbia,6.49,185,124.6,1/28/2022,1/8/2022
+Silver,Manga,Open Booth,Mobile Payment,Chips,Paulette,Suburbia,17.45,154,23.11,11/26/2022,7/6/2022
+Silver,Gaming,VIP,Cash,Coffee,Lisbeth,Suburbia,14.59,87,410.69,3/12/2022,9/27/2022
+Gold,Gaming,VIP,Credit Card,Coffee,Shannon,Downtown,39.04,197,63.3,10/21/2022,12/3/2022
+Bronze,Manga,VIP,Cash,Chips,Ophelia,Uptown,14.7,86,485.62,8/9/2022,12/9/2022
+Bronze,Manga,VIP,Cash,Coffee,Grannie,Downtown,26.61,129,318.9,5/25/2022,3/3/2022
+Silver,Manga,Private,Cash,Soda,Millie,Uptown,14.31,122,468.47,1/13/2022,2/22/2022
+Silver,Manga,VIP,Cash,Tea,Noelani,Suburbia,27.61,79,226.52,8/14/2022,4/20/2022
+Gold,Gaming,Private,Mobile Payment,Chips,Lelia,Uptown,35.74,99,173.55,12/25/2022,1/6/2022
+Bronze,Manga,Open Booth,Cash,Chips,Gavra,Uptown,32.54,220,31.23,3/2/2022,1/5/2022
+Gold,Study,Open Booth,Cash,Tea,Babette,Uptown,32.64,174,367.48,6/21/2022,5/29/2022
+Silver,Manga,Private,Cash,Tea,Leeann,Downtown,35.92,183,100.53,11/6/2022,5/7/2022
+Bronze,Study,Private,Cash,Tea,Erastus,Downtown,8.03,50,161.74,11/24/2022,2/28/2022
+Gold,Study,Private,Cash,Soda,Weston,Downtown,49.69,102,457.19,1/15/2022,8/27/2022
+Silver,Study,VIP,Credit Card,Tea,Anabel,Downtown,11.39,125,486.51,10/7/2022,11/28/2022
+Silver,Study,Private,Credit Card,Coffee,Rik,Suburbia,40.41,115,274.33,11/27/2022,4/6/2022
+Silver,Manga,Open Booth,Credit Card,Coffee,Lazarus,Suburbia,20.56,102,382.42,2/23/2022,6/19/2022
+Bronze,Manga,Open Booth,Cash,Coffee,Gerladina,Suburbia,21.68,160,248.18,8/5/2022,2/16/2022
+Bronze,Manga,Private,Mobile Payment,Chips,Oby,Uptown,22.31,27,107.21,10/4/2022,10/31/2022
+Silver,Study,Open Booth,Credit Card,Tea,Joshuah,Suburbia,12.48,72,462.13,8/9/2022,9/13/2022
+Gold,Study,Private,Mobile Payment,Chips,Maegan,Suburbia,35.98,25,122.53,1/21/2022,1/15/2022
+Bronze,Gaming,Private,Mobile Payment,Soda,Tremaine,Uptown,37.66,119,308.95,5/18/2022,10/20/2022
+Gold,Study,VIP,Credit Card,Chips,Erma,Downtown,23.85,21,165.34,10/24/2022,10/2/2022
+Gold,Manga,Private,Credit Card,Soda,Riordan,Suburbia,32.83,142,100.02,5/31/2022,3/2/2022
+Bronze,Gaming,Open Booth,Credit Card,Tea,Peder,Suburbia,16.57,83,158.53,8/10/2022,1/23/2022
+Bronze,Manga,Private,Mobile Payment,Chips,Trula,Uptown,7.13,64,131.65,12/29/2022,5/15/2022
+Silver,Gaming,VIP,Mobile Payment,Soda,Rodrique,Uptown,40.39,233,206.9,10/20/2022,10/6/2022
+Bronze,Study,Open Booth,Mobile Payment,Coffee,Karl,Suburbia,19.17,149,204.35,10/25/2022,9/1/2022
+Gold,Manga,Private,Mobile Payment,Coffee,Aldwin,Downtown,44.63,100,122.56,9/2/2022,4/16/2022
+Silver,Gaming,VIP,Credit Card,Soda,Georgia,Uptown,41.93,63,119.56,10/12/2022,10/7/2022
+Silver,Manga,Private,Mobile Payment,Soda,Demetre,Uptown,16.2,137,56.1,9/12/2022,3/29/2022
+Bronze,Study,VIP,Cash,Soda,Franz,Suburbia,37.83,16,166.69,4/11/2022,1/22/2022
+Bronze,Study,Open Booth,Mobile Payment,Soda,Roley,Downtown,16.65,109,106.1,10/25/2022,10/23/2022
+Gold,Gaming,Private,Mobile Payment,Tea,Skipper,Suburbia,10.61,186,487.79,9/27/2022,8/28/2022
+Silver,Gaming,Open Booth,Credit Card,Chips,Clayton,Downtown,27.97,49,284.37,10/20/2022,2/12/2022
+Bronze,Gaming,VIP,Cash,Soda,Brion,Downtown,19.92,27,75.05,9/11/2022,3/8/2022
+Gold,Manga,Private,Mobile Payment,Chips,Trefor,Uptown,39.1,180,238.51,3/7/2022,6/20/2022
+Bronze,Manga,Open Booth,Credit Card,Coffee,Rex,Suburbia,17.05,166,281.6,11/2/2022,5/7/2022
+Bronze,Gaming,VIP,Mobile Payment,Coffee,Adan,Uptown,42.02,181,16.53,7/15/2022,8/29/2022
+Silver,Gaming,VIP,Credit Card,Chips,Rubia,Suburbia,40.68,52,334.17,3/7/2022,10/10/2022
+Silver,Study,Open Booth,Credit Card,Chips,Wildon,Downtown,36.29,101,98.8,3/2/2022,6/7/2022
+Bronze,Study,VIP,Cash,Tea,Tamarra,Suburbia,17.0,151,184.86,2/17/2022,8/26/2022
+Silver,Gaming,Open Booth,Credit Card,Coffee,Lin,Uptown,6.19,205,127.02,3/30/2022,12/9/2022
+Bronze,Manga,VIP,Credit Card,Chips,Reube,Suburbia,14.45,186,451.92,5/16/2022,12/6/2022
+Bronze,Manga,Open Booth,Mobile Payment,Chips,Gerladina,Uptown,27.02,166,5.23,4/16/2022,2/2/2022
+Bronze,Gaming,Private,Credit Card,Coffee,Keelia,Downtown,36.9,159,127.56,6/30/2022,5/16/2022
+Gold,Gaming,Private,Cash,Coffee,Armand,Suburbia,41.97,55,464.29,3/19/2022,4/5/2022
+Silver,Study,Private,Cash,Chips,Corrinne,Uptown,11.43,45,8.86,2/1/2022,1/30/2022
+Gold,Manga,VIP,Mobile Payment,Chips,Maura,Uptown,8.69,196,86.99,8/9/2022,6/11/2022
+Bronze,Manga,VIP,Mobile Payment,Coffee,Lou,Suburbia,20.56,141,221.24,10/10/2022,9/25/2022
+Silver,Manga,Private,Mobile Payment,Coffee,Dennie,Suburbia,21.61,229,302.33,3/1/2022,8/18/2022
+Silver,Manga,Private,Cash,Tea,Estevan,Suburbia,17.66,43,356.61,3/22/2022,5/10/2022
+Bronze,Gaming,Private,Credit Card,Chips,Pate,Downtown,16.47,166,176.22,6/6/2022,3/5/2022
+Gold,Study,VIP,Mobile Payment,Soda,Neile,Suburbia,37.02,240,288.95,11/26/2022,7/23/2022
+Bronze,Gaming,Private,Credit Card,Soda,Kelvin,Downtown,27.3,60,119.16,4/14/2022,4/2/2022
+Silver,Gaming,Open Booth,Mobile Payment,Tea,Lou,Uptown,20.85,54,346.39,10/18/2022,5/25/2022
+Silver,Study,Private,Cash,Soda,Filip,Suburbia,43.66,202,469.44,5/24/2022,6/30/2022
+Bronze,Gaming,VIP,Mobile Payment,Tea,Emiline,Uptown,45.12,240,397.05,2/2/2022,4/18/2022
+Gold,Gaming,Private,Mobile Payment,Soda,Jen,Suburbia,36.25,26,491.01,7/2/2022,10/11/2022
+Bronze,Manga,Open Booth,Mobile Payment,Soda,Antin,Suburbia,23.47,79,384.87,6/5/2022,8/3/2022
+Bronze,Manga,Private,Credit Card,Coffee,Obediah,Suburbia,42.77,114,135.02,2/21/2022,2/18/2022
+Silver,Manga,Private,Cash,Chips,Rollin,Downtown,26.63,126,334.71,4/11/2022,9/15/2022
+Bronze,Gaming,Open Booth,Credit Card,Chips,Jereme,Downtown,46.84,168,468.25,6/8/2022,3/4/2022
+Gold,Gaming,Open Booth,Mobile Payment,Chips,Cecilla,Uptown,44.57,143,112.27,3/20/2022,8/20/2022
+Silver,Manga,Private,Credit Card,Tea,Ashlie,Suburbia,9.78,138,23.87,1/10/2022,4/16/2022
+Bronze,Manga,Private,Cash,Tea,Drona,Downtown,19.48,195,96.84,1/30/2022,7/5/2022
+Silver,Manga,Open Booth,Mobile Payment,Soda,Krisha,Downtown,34.36,233,374.15,9/26/2022,6/29/2022
+Silver,Manga,VIP,Cash,Soda,Giselle,Uptown,11.35,193,485.78,2/9/2022,8/8/2022
+Silver,Gaming,VIP,Mobile Payment,Coffee,Vallie,Suburbia,40.71,45,251.57,1/2/2022,2/5/2022
+Gold,Study,Private,Credit Card,Coffee,Beryl,Uptown,49.02,217,161.2,4/3/2022,5/25/2022
+Silver,Study,Private,Cash,Chips,Rosella,Downtown,22.09,55,158.72,10/24/2022,11/10/2022
+Gold,Gaming,Open Booth,Credit Card,Soda,Josephina,Downtown,17.26,199,18.4,7/30/2022,11/22/2022
+Bronze,Gaming,VIP,Credit Card,Soda,Wrennie,Suburbia,13.91,33,469.0,7/24/2022,11/29/2022
+Bronze,Gaming,VIP,Credit Card,Coffee,Erroll,Downtown,29.23,140,419.1,7/2/2022,5/2/2022
+Gold,Gaming,Private,Mobile Payment,Chips,Kacy,Suburbia,8.4,87,66.29,12/29/2022,12/20/2022
+Gold,Study,VIP,Credit Card,Chips,Tom,Uptown,31.36,154,83.97,4/5/2022,10/15/2022
+Gold,Manga,Open Booth,Credit Card,Soda,Bradney,Downtown,39.94,137,122.61,4/22/2022,8/6/2022
+Bronze,Gaming,VIP,Credit Card,Coffee,Elianore,Suburbia,17.44,54,249.56,5/19/2022,4/6/2022
+Gold,Gaming,Private,Mobile Payment,Soda,Sena,Suburbia,33.12,193,361.11,7/7/2022,11/18/2022
+Gold,Gaming,Open Booth,Mobile Payment,Coffee,Pincus,Uptown,34.72,205,113.38,2/6/2022,10/21/2022
+Bronze,Study,Open Booth,Credit Card,Coffee,Angie,Suburbia,15.61,227,345.2,5/12/2022,10/30/2022
+Silver,Gaming,Private,Mobile Payment,Chips,Gates,Suburbia,6.06,161,157.04,4/3/2022,7/21/2022
+Silver,Manga,VIP,Mobile Payment,Tea,Arda,Suburbia,49.11,122,286.56,2/5/2022,10/11/2022
+Silver,Gaming,Private,Cash,Tea,Rachele,Uptown,20.04,82,488.84,5/22/2022,6/21/2022
+Gold,Gaming,Private,Cash,Coffee,Magdalen,Downtown,32.32,181,194.47,11/21/2022,10/14/2022
+Bronze,Manga,VIP,Cash,Coffee,Warner,Downtown,30.96,21,226.24,4/28/2022,12/15/2022
+Bronze,Study,Private,Cash,Coffee,Kenon,Downtown,17.98,225,447.68,5/26/2022,5/1/2022
+Gold,Study,Private,Mobile Payment,Coffee,Lucian,Uptown,45.86,130,15.3,5/21/2022,8/11/2022
+Gold,Gaming,Private,Credit Card,Coffee,Romain,Suburbia,34.07,129,25.51,8/7/2022,10/29/2022
+Gold,Manga,VIP,Mobile Payment,Tea,Rolfe,Uptown,35.89,149,480.13,8/11/2022,9/11/2022
+Silver,Gaming,Private,Cash,Tea,Brenn,Downtown,33.56,16,40.34,4/9/2022,3/28/2022
+Gold,Study,Private,Cash,Tea,Ruprecht,Downtown,34.87,185,486.36,5/24/2022,1/23/2022
+Gold,Manga,Private,Credit Card,Chips,Dylan,Suburbia,9.98,135,433.24,12/1/2022,10/14/2022
+Bronze,Manga,Open Booth,Credit Card,Coffee,Rochella,Uptown,23.55,43,147.05,5/1/2022,11/30/2022
+Bronze,Study,VIP,Cash,Chips,Demetre,Downtown,9.16,77,468.67,9/6/2022,9/7/2022
+Silver,Manga,Open Booth,Mobile Payment,Soda,Bee,Downtown,19.97,202,461.72,12/3/2022,9/9/2022
+Gold,Study,VIP,Credit Card,Coffee,Pauletta,Suburbia,32.63,172,45.38,9/18/2022,1/9/2022
+Gold,Manga,Private,Mobile Payment,Coffee,Marilee,Uptown,16.37,238,353.19,11/1/2022,3/25/2022
+Bronze,Study,Open Booth,Mobile Payment,Tea,Torre,Downtown,45.49,172,486.72,12/24/2022,10/20/2022
+Silver,Manga,Private,Mobile Payment,Soda,Lek,Uptown,24.32,180,198.38,3/2/2022,1/5/2022
+Gold,Gaming,Open Booth,Cash,Tea,Bevvy,Downtown,12.45,216,244.65,1/6/2022,5/10/2022
+Gold,Gaming,Open Booth,Credit Card,Chips,Arri,Suburbia,44.22,155,352.33,8/15/2022,6/25/2022
+Gold,Manga,Private,Cash,Tea,Demetris,Uptown,27.69,71,405.11,9/5/2022,11/23/2022
+Bronze,Manga,Private,Mobile Payment,Tea,Allayne,Uptown,37.43,176,418.59,1/24/2022,4/7/2022
+Silver,Study,Private,Credit Card,Tea,Loria,Suburbia,24.07,73,207.98,11/6/2022,9/18/2022
+Silver,Gaming,VIP,Credit Card,Coffee,Oriana,Uptown,10.49,40,194.08,12/15/2022,8/18/2022
+Bronze,Manga,VIP,Credit Card,Coffee,Dulcinea,Downtown,13.04,168,477.02,12/8/2022,10/29/2022
+Bronze,Gaming,Open Booth,Mobile Payment,Soda,Mandie,Downtown,13.97,184,251.72,10/13/2022,6/7/2022
+Gold,Gaming,Private,Mobile Payment,Soda,Janine,Uptown,27.06,184,74.71,11/5/2022,8/27/2022
+Bronze,Manga,Open Booth,Mobile Payment,Soda,Fianna,Uptown,24.2,78,42.86,4/15/2022,8/27/2022
+Gold,Gaming,Open Booth,Mobile Payment,Soda,Herschel,Suburbia,34.43,191,295.65,1/14/2022,8/26/2022
+Gold,Manga,Open Booth,Cash,Coffee,Ursala,Downtown,24.24,139,44.85,2/26/2022,1/1/2022
+Bronze,Gaming,VIP,Credit Card,Soda,Hakim,Uptown,10.15,126,262.49,10/28/2022,8/6/2022
+Gold,Study,Open Booth,Credit Card,Chips,Agneta,Downtown,24.11,182,460.18,8/22/2022,2/21/2022
+Silver,Study,VIP,Mobile Payment,Coffee,Kittie,Downtown,27.83,91,84.79,3/24/2022,4/7/2022
+Silver,Study,Private,Cash,Soda,Krysta,Suburbia,7.92,184,427.21,4/1/2022,12/11/2022
+Silver,Study,Open Booth,Credit Card,Coffee,Ellwood,Uptown,18.65,100,485.67,1/26/2022,2/27/2022
+Silver,Study,Open Booth,Mobile Payment,Coffee,Luther,Uptown,17.23,81,57.97,9/11/2022,11/19/2022
+Gold,Manga,VIP,Credit Card,Soda,Nicola,Downtown,33.71,72,217.4,6/29/2022,5/10/2022
+Bronze,Study,Open Booth,Credit Card,Coffee,Gale,Suburbia,26.05,85,363.82,10/28/2022,6/30/2022
+Gold,Study,Open Booth,Mobile Payment,Soda,Tallulah,Suburbia,35.41,109,189.06,7/19/2022,11/1/2022
+Silver,Study,Open Booth,Cash,Tea,Tades,Suburbia,45.18,109,100.24,11/15/2022,7/11/2022
+Bronze,Study,Open Booth,Cash,Chips,Ardra,Uptown,11.32,172,321.63,1/8/2022,3/15/2022
+Silver,Study,Open Booth,Cash,Tea,Phedra,Suburbia,20.68,78,78.77,7/5/2022,12/25/2022
+Gold,Manga,Private,Credit Card,Coffee,Waite,Suburbia,5.75,200,250.02,2/22/2022,6/13/2022
+Gold,Gaming,Open Booth,Credit Card,Coffee,Dalila,Suburbia,42.52,194,363.39,6/13/2022,8/1/2022
+Bronze,Gaming,VIP,Cash,Chips,Gradey,Uptown,34.55,92,144.64,6/27/2022,6/22/2022
+Gold,Study,Private,Cash,Tea,Fernanda,Suburbia,23.45,134,279.22,8/4/2022,12/9/2022
+Bronze,Gaming,Open Booth,Credit Card,Chips,Maisie,Downtown,17.35,61,472.86,2/9/2022,6/4/2022
+Gold,Manga,Open Booth,Cash,Coffee,Carrissa,Suburbia,39.35,28,350.98,10/16/2022,5/6/2022
+Gold,Study,VIP,Cash,Tea,Allsun,Uptown,18.32,115,94.93,8/6/2022,1/14/2022
+Silver,Manga,Private,Cash,Coffee,Marj,Uptown,36.98,42,170.61,7/7/2022,5/19/2022
+Gold,Manga,VIP,Credit Card,Soda,Shel,Uptown,19.6,207,472.05,1/23/2022,5/15/2022
+Silver,Gaming,Open Booth,Credit Card,Soda,Eb,Uptown,40.96,108,430.68,9/23/2022,9/8/2022
+Gold,Gaming,Open Booth,Cash,Chips,Edeline,Uptown,18.73,22,172.98,9/22/2022,4/5/2022
+Silver,Gaming,Open Booth,Credit Card,Tea,Tyne,Downtown,5.87,153,244.15,11/19/2022,9/6/2022
+Gold,Study,VIP,Cash,Coffee,Hagan,Uptown,13.64,94,283.24,8/21/2022,2/25/2022
+Gold,Study,Open Booth,Credit Card,Tea,Marilee,Downtown,8.72,106,377.35,1/23/2022,4/10/2022
+Gold,Manga,Private,Mobile Payment,Tea,Thatch,Downtown,27.97,92,429.75,9/4/2022,6/5/2022
+Gold,Manga,Open Booth,Cash,Coffee,Rand,Suburbia,49.38,77,53.17,6/12/2022,8/18/2022
+Bronze,Gaming,Private,Cash,Chips,Curry,Suburbia,26.59,119,227.54,9/24/2022,4/29/2022
+Silver,Gaming,Open Booth,Credit Card,Soda,Janet,Uptown,26.09,108,150.71,6/13/2022,4/15/2022
+Gold,Gaming,Private,Credit Card,Soda,Barbara-anne,Suburbia,41.28,215,274.06,7/12/2022,6/10/2022
+Bronze,Manga,VIP,Mobile Payment,Soda,Donna,Uptown,15.08,38,5.98,12/22/2022,4/19/2022
+Gold,Gaming,Private,Mobile Payment,Coffee,Ruthy,Suburbia,43.42,130,139.19,1/18/2022,5/28/2022
+Gold,Study,Private,Cash,Soda,Hedy,Downtown,11.93,239,87.74,8/29/2022,2/7/2022
+Silver,Gaming,Open Booth,Credit Card,Tea,Georgie,Uptown,47.59,157,245.71,6/8/2022,2/6/2022
+Gold,Gaming,Open Booth,Mobile Payment,Chips,Zolly,Uptown,43.29,138,378.57,5/12/2022,8/27/2022
+Silver,Gaming,Open Booth,Credit Card,Chips,Dru,Downtown,11.71,33,127.1,11/13/2022,11/23/2022
+Bronze,Study,Private,Credit Card,Chips,Natal,Suburbia,26.37,52,92.02,1/3/2022,9/30/2022
+Bronze,Study,Open Booth,Mobile Payment,Coffee,Teodoor,Suburbia,7.21,119,204.28,11/29/2022,2/22/2022
+Silver,Study,Open Booth,Mobile Payment,Chips,Gradeigh,Suburbia,29.98,69,430.15,6/2/2022,1/15/2022
+Silver,Gaming,VIP,Cash,Coffee,Willette,Suburbia,34.56,179,180.34,12/25/2022,7/9/2022
+Silver,Manga,VIP,Credit Card,Tea,Werner,Suburbia,11.76,102,381.43,7/9/2022,2/19/2022
+Gold,Manga,VIP,Mobile Payment,Coffee,Kalvin,Suburbia,13.52,177,390.86,11/28/2022,4/28/2022
+Silver,Gaming,Open Booth,Credit Card,Soda,Keenan,Downtown,33.2,153,115.19,8/15/2022,5/30/2022
+Gold,Study,Open Booth,Credit Card,Chips,Jacintha,Downtown,38.08,85,254.65,10/4/2022,5/13/2022
+Silver,Gaming,Open Booth,Credit Card,Chips,Yanaton,Uptown,5.31,38,428.01,2/8/2022,5/4/2022
+Silver,Study,VIP,Cash,Coffee,Scott,Downtown,11.25,138,271.34,12/20/2022,3/7/2022
+Gold,Study,VIP,Credit Card,Tea,Bernie,Suburbia,49.82,176,85.32,2/11/2022,5/22/2022
+Silver,Gaming,Private,Mobile Payment,Coffee,Redford,Uptown,23.01,61,199.55,6/4/2022,3/26/2022
+Silver,Gaming,VIP,Cash,Tea,Guthry,Downtown,30.92,236,473.86,7/24/2022,10/14/2022
+Silver,Gaming,VIP,Credit Card,Soda,Mira,Uptown,24.97,147,88.6,8/16/2022,11/24/2022
+Gold,Study,VIP,Credit Card,Soda,Calla,Uptown,44.58,148,186.22,8/31/2022,2/26/2022
+Bronze,Study,Open Booth,Mobile Payment,Tea,Rab,Downtown,35.22,107,14.09,4/27/2022,10/2/2022
+Gold,Gaming,VIP,Credit Card,Chips,Stanislas,Downtown,7.92,127,42.73,3/19/2022,2/11/2022
+Silver,Gaming,Open Booth,Cash,Chips,Aldric,Suburbia,24.26,127,116.19,7/31/2022,2/18/2022
+Gold,Manga,VIP,Mobile Payment,Coffee,Kaia,Uptown,28.09,107,360.37,10/13/2022,10/4/2022
+Bronze,Gaming,VIP,Mobile Payment,Chips,Marga,Suburbia,34.42,128,298.82,2/10/2022,10/18/2022
+Bronze,Manga,Open Booth,Credit Card,Soda,Eldridge,Uptown,31.8,204,63.93,7/19/2022,3/2/2022
+Gold,Study,Private,Cash,Chips,Sean,Downtown,18.15,27,302.96,11/18/2022,2/27/2022
+Silver,Gaming,Private,Cash,Coffee,Ilario,Suburbia,33.72,237,467.84,11/16/2022,10/31/2022
+Bronze,Study,Private,Cash,Soda,Maynard,Suburbia,23.78,86,204.8,8/26/2022,10/2/2022
+Gold,Manga,Open Booth,Cash,Tea,Cristabel,Downtown,22.32,161,421.2,11/29/2022,9/21/2022
+Silver,Manga,Open Booth,Cash,Soda,Alexandro,Downtown,27.32,133,174.04,8/5/2022,9/25/2022
+Gold,Gaming,VIP,Cash,Tea,Maud,Downtown,8.65,218,329.19,5/1/2022,2/16/2022
+Bronze,Manga,Private,Cash,Soda,Christophe,Suburbia,13.05,45,208.28,7/30/2022,7/30/2022
+Gold,Manga,VIP,Cash,Coffee,Cassandre,Downtown,16.24,191,53.89,6/27/2022,12/10/2022
+Bronze,Manga,Open Booth,Mobile Payment,Coffee,Sid,Downtown,35.1,212,76.08,6/10/2022,3/20/2022
+Bronze,Gaming,VIP,Mobile Payment,Coffee,Rosemarie,Suburbia,7.1,221,410.37,2/26/2022,4/1/2022
+Silver,Study,Private,Mobile Payment,Chips,Leodora,Uptown,17.69,133,249.73,3/9/2022,10/29/2022
+Gold,Study,Open Booth,Cash,Chips,Melitta,Uptown,26.44,47,417.7,3/9/2022,3/3/2022
+Bronze,Study,Open Booth,Mobile Payment,Tea,Base,Uptown,14.44,29,251.12,11/23/2022,1/20/2022
+Bronze,Gaming,Private,Cash,Coffee,Hilary,Uptown,23.69,53,426.86,1/6/2022,4/23/2022
+Bronze,Gaming,VIP,Cash,Coffee,Harmonie,Uptown,48.04,84,378.83,5/25/2022,11/13/2022
+Silver,Gaming,Open Booth,Cash,Coffee,Kitty,Uptown,12.45,206,483.58,4/28/2022,2/28/2022
+Bronze,Manga,VIP,Credit Card,Soda,Regan,Suburbia,29.2,82,409.07,7/6/2022,2/2/2022
+Gold,Study,Open Booth,Credit Card,Tea,Saxe,Downtown,11.77,127,263.24,1/13/2022,10/30/2022
+Silver,Gaming,VIP,Credit Card,Soda,Normie,Uptown,5.0,154,199.33,4/13/2022,12/14/2022
+Gold,Study,Private,Credit Card,Chips,Locke,Suburbia,21.18,218,152.32,9/18/2022,8/5/2022
+Bronze,Gaming,Open Booth,Mobile Payment,Chips,Colene,Downtown,15.94,79,196.01,9/24/2022,3/25/2022
+Gold,Study,Private,Mobile Payment,Tea,Sibeal,Downtown,32.14,158,453.58,2/12/2022,12/9/2022
+Bronze,Study,VIP,Mobile Payment,Soda,Alexine,Uptown,15.28,33,192.12,9/21/2022,1/8/2022
+Silver,Manga,VIP,Cash,Tea,Lorry,Uptown,44.72,40,399.07,12/28/2022,9/21/2022
+Bronze,Manga,VIP,Mobile Payment,Chips,Julius,Suburbia,36.9,29,87.25,9/30/2022,12/10/2022
+Gold,Study,Private,Cash,Chips,Garv,Suburbia,35.54,101,238.62,3/9/2022,5/5/2022
+Silver,Gaming,Private,Credit Card,Tea,Alexandrina,Downtown,37.73,95,20.09,5/22/2022,9/7/2022
+Bronze,Study,Open Booth,Credit Card,Soda,Harry,Downtown,45.27,17,452.02,12/11/2022,8/30/2022
+Bronze,Study,VIP,Credit Card,Soda,Grange,Uptown,5.1,157,223.2,2/14/2022,8/12/2022
+Bronze,Study,Open Booth,Mobile Payment,Soda,Cassy,Suburbia,9.7,136,296.31,12/28/2022,12/27/2022
+Gold,Manga,Open Booth,Cash,Soda,Eugen,Uptown,38.91,207,191.79,7/19/2022,2/16/2022
+Silver,Study,Private,Cash,Soda,Avrom,Uptown,35.04,41,225.66,8/9/2022,6/13/2022
+Bronze,Manga,VIP,Credit Card,Tea,Even,Suburbia,29.43,37,272.45,1/13/2022,4/23/2022
+Bronze,Manga,Private,Credit Card,Chips,Renate,Uptown,13.63,88,388.33,12/20/2022,5/7/2022
+Gold,Study,VIP,Credit Card,Tea,Mignonne,Suburbia,12.93,32,166.63,8/13/2022,2/27/2022
+Gold,Gaming,VIP,Mobile Payment,Tea,Nollie,Suburbia,48.84,37,0.63,7/26/2022,12/5/2022
+Gold,Study,Open Booth,Credit Card,Chips,Paulette,Downtown,35.83,216,329.79,6/18/2022,2/28/2022
+Gold,Gaming,VIP,Cash,Soda,Leroi,Suburbia,35.88,59,95.34,2/18/2022,4/2/2022
+Bronze,Gaming,Open Booth,Cash,Coffee,Kalina,Suburbia,28.55,128,327.62,1/30/2022,11/17/2022
+Gold,Study,VIP,Cash,Soda,Klarika,Uptown,30.75,210,178.12,10/18/2022,6/17/2022
+Silver,Study,Private,Credit Card,Tea,Carter,Suburbia,19.86,218,419.39,10/1/2022,7/28/2022
+Bronze,Gaming,VIP,Credit Card,Soda,Hew,Downtown,16.29,42,214.49,5/5/2022,10/16/2022
+Silver,Gaming,Open Booth,Mobile Payment,Tea,Scot,Uptown,45.74,96,221.54,1/14/2022,9/14/2022
+Bronze,Manga,Open Booth,Mobile Payment,Coffee,Mellisa,Downtown,11.96,210,383.18,8/30/2022,7/17/2022
+Bronze,Gaming,VIP,Credit Card,Coffee,Ad,Suburbia,37.26,137,384.75,5/18/2022,12/4/2022
+Silver,Study,VIP,Mobile Payment,Coffee,Shela,Uptown,38.93,240,182.04,4/8/2022,10/2/2022
+Bronze,Study,Open Booth,Credit Card,Soda,Neill,Uptown,9.92,127,38.95,10/24/2022,3/16/2022
+Silver,Study,Private,Credit Card,Tea,Jeremie,Suburbia,11.51,139,449.86,4/8/2022,8/12/2022
+Bronze,Gaming,Private,Credit Card,Coffee,Fidole,Downtown,32.25,44,212.61,5/21/2022,1/3/2022
+Gold,Gaming,Open Booth,Cash,Tea,Philomena,Suburbia,44.02,37,446.78,9/16/2022,1/25/2022
+Gold,Manga,Open Booth,Cash,Coffee,Juliana,Uptown,40.59,122,478.79,5/26/2022,2/1/2022
+Bronze,Gaming,Open Booth,Credit Card,Coffee,Tatiana,Suburbia,27.11,107,175.85,7/6/2022,5/2/2022
+Silver,Gaming,Open Booth,Mobile Payment,Soda,Winna,Suburbia,8.08,17,363.65,5/24/2022,4/30/2022
+Gold,Manga,VIP,Credit Card,Soda,Asher,Downtown,41.9,102,288.0,2/24/2022,5/25/2022
+Silver,Gaming,Private,Credit Card,Soda,Luciano,Suburbia,24.44,64,143.33,4/30/2022,4/29/2022
+Silver,Gaming,VIP,Credit Card,Chips,Bevvy,Uptown,22.22,191,498.05,5/4/2022,7/14/2022
+Gold,Manga,VIP,Cash,Coffee,Simonette,Downtown,11.04,82,213.44,11/3/2022,4/4/2022
+Gold,Study,Open Booth,Mobile Payment,Coffee,Aryn,Downtown,22.13,149,404.95,1/15/2022,10/4/2022
+Bronze,Gaming,Open Booth,Cash,Tea,Kliment,Downtown,7.42,72,257.87,8/21/2022,4/25/2022
+Gold,Manga,VIP,Credit Card,Coffee,Brendan,Downtown,22.82,165,177.12,11/20/2022,7/28/2022
+Gold,Manga,Open Booth,Cash,Coffee,Celisse,Suburbia,16.98,180,279.93,8/25/2022,4/4/2022
+Gold,Manga,Private,Cash,Chips,Dion,Uptown,17.61,175,349.93,8/23/2022,2/17/2022
+Silver,Gaming,Open Booth,Credit Card,Tea,Kristine,Downtown,13.88,195,311.41,5/3/2022,4/25/2022
+Silver,Manga,Open Booth,Credit Card,Chips,Roley,Downtown,14.04,26,17.05,6/10/2022,4/15/2022
+Bronze,Gaming,VIP,Cash,Chips,Ailsun,Suburbia,47.97,234,478.65,11/13/2022,5/6/2022
+Silver,Study,VIP,Credit Card,Tea,Miltie,Suburbia,49.64,132,495.05,2/23/2022,9/2/2022
+Bronze,Gaming,VIP,Credit Card,Coffee,Carley,Suburbia,18.93,35,152.25,2/15/2022,4/29/2022
+Silver,Manga,VIP,Cash,Coffee,Nichol,Suburbia,26.94,38,378.17,11/13/2022,3/7/2022
+Bronze,Gaming,VIP,Credit Card,Tea,Shela,Uptown,42.93,44,149.34,8/13/2022,11/30/2022
+Gold,Manga,VIP,Credit Card,Tea,Gannon,Suburbia,33.58,105,374.87,10/5/2022,5/29/2022
+Gold,Gaming,Private,Credit Card,Chips,Nils,Uptown,44.35,168,246.61,7/11/2022,6/26/2022
+Gold,Manga,Open Booth,Credit Card,Coffee,Veronica,Downtown,24.66,201,96.75,2/10/2022,4/5/2022
+Bronze,Study,VIP,Mobile Payment,Chips,Had,Uptown,26.6,236,497.49,8/27/2022,11/9/2022
+Silver,Study,VIP,Credit Card,Chips,Maura,Downtown,42.05,84,467.99,6/14/2022,5/22/2022
+Bronze,Study,VIP,Mobile Payment,Coffee,Sibbie,Downtown,41.62,133,161.3,6/16/2022,7/17/2022
+Silver,Gaming,Open Booth,Credit Card,Chips,Edvard,Uptown,14.39,210,12.58,1/6/2022,11/13/2022
+Bronze,Manga,Private,Cash,Tea,Denis,Uptown,43.67,154,200.09,7/30/2022,4/5/2022
+Bronze,Gaming,Private,Cash,Tea,Roana,Uptown,40.85,210,194.68,3/31/2022,1/29/2022
+Silver,Gaming,VIP,Mobile Payment,Soda,Dreddy,Downtown,21.17,62,415.82,3/10/2022,4/22/2022
+Silver,Study,VIP,Credit Card,Tea,Florina,Uptown,39.25,130,475.32,8/18/2022,4/30/2022
+Silver,Manga,VIP,Mobile Payment,Soda,Arny,Suburbia,33.99,148,413.96,5/5/2022,2/10/2022
+Silver,Gaming,Private,Credit Card,Tea,Hewitt,Uptown,32.2,197,417.67,8/21/2022,4/29/2022
+Silver,Study,Private,Credit Card,Coffee,Phillipe,Suburbia,48.59,85,141.67,8/17/2022,5/16/2022
+Silver,Gaming,Private,Credit Card,Coffee,Perla,Downtown,33.37,193,153.08,1/25/2022,11/3/2022
+Bronze,Study,Private,Cash,Tea,Yorke,Uptown,37.12,122,20.31,1/19/2022,11/1/2022
+Bronze,Manga,Open Booth,Cash,Tea,Willow,Downtown,30.11,208,440.74,2/3/2022,9/8/2022
+Gold,Gaming,Private,Credit Card,Soda,Ethelyn,Downtown,22.57,195,144.68,12/22/2022,10/28/2022
+Gold,Gaming,VIP,Credit Card,Chips,Jobyna,Uptown,16.36,32,114.26,1/24/2022,3/16/2022
+Silver,Study,VIP,Mobile Payment,Coffee,Amitie,Suburbia,44.06,92,207.58,2/20/2022,7/9/2022
+Bronze,Gaming,Open Booth,Mobile Payment,Tea,Jacklyn,Suburbia,20.82,125,360.38,9/1/2022,4/6/2022
+Gold,Manga,VIP,Mobile Payment,Tea,Fawn,Downtown,16.72,62,450.42,2/25/2022,11/14/2022
+Bronze,Gaming,VIP,Cash,Tea,Roxy,Suburbia,19.7,46,171.54,11/23/2022,8/7/2022
+Bronze,Gaming,VIP,Mobile Payment,Soda,Roxie,Downtown,29.7,191,271.55,10/23/2022,7/7/2022
+Silver,Manga,VIP,Mobile Payment,Chips,Valentin,Suburbia,42.94,192,180.89,1/25/2022,8/6/2022
+Bronze,Manga,Open Booth,Mobile Payment,Soda,Bondy,Uptown,24.87,15,176.43,10/10/2022,6/17/2022
+Gold,Study,Private,Mobile Payment,Tea,Gabriele,Uptown,37.02,240,217.06,5/21/2022,2/16/2022
+Silver,Manga,VIP,Mobile Payment,Coffee,Dickie,Downtown,24.68,24,39.21,1/29/2022,8/20/2022
+Silver,Manga,Private,Cash,Coffee,Denise,Downtown,24.45,191,128.9,3/3/2022,7/18/2022
+Silver,Manga,VIP,Cash,Tea,Nealy,Suburbia,38.78,17,371.82,9/24/2022,11/2/2022
+Gold,Manga,Open Booth,Cash,Chips,Adelaida,Suburbia,18.3,44,85.12,6/25/2022,11/28/2022
+Silver,Study,VIP,Credit Card,Soda,Gavrielle,Uptown,18.7,25,226.21,1/10/2022,11/11/2022
+Silver,Gaming,VIP,Cash,Tea,Ewart,Suburbia,39.32,60,18.47,5/26/2022,10/12/2022
+Bronze,Study,VIP,Credit Card,Tea,Kenn,Uptown,7.97,109,421.89,11/14/2022,10/2/2022
+Gold,Study,VIP,Credit Card,Chips,Orin,Uptown,35.29,224,279.94,10/2/2022,8/21/2022
+Silver,Manga,Open Booth,Credit Card,Tea,Brewster,Downtown,18.19,231,453.94,12/15/2022,12/9/2022
+Gold,Gaming,Open Booth,Cash,Coffee,Sibylle,Uptown,37.46,134,259.2,9/22/2022,5/20/2022
+Gold,Manga,Open Booth,Credit Card,Chips,Fidole,Uptown,20.73,81,283.64,11/23/2022,3/3/2022
+Bronze,Manga,Private,Cash,Coffee,Sherlocke,Uptown,19.45,106,487.34,8/5/2022,2/21/2022
+Silver,Gaming,VIP,Cash,Soda,Lacy,Uptown,44.55,72,402.62,1/27/2022,8/16/2022
+Silver,Study,Open Booth,Credit Card,Chips,Orren,Downtown,38.58,37,12.81,9/7/2022,1/11/2022
+Silver,Study,Open Booth,Cash,Chips,Gerda,Downtown,38.87,56,179.53,6/20/2022,6/10/2022
+Silver,Study,VIP,Credit Card,Soda,Faye,Uptown,25.0,83,98.3,9/12/2022,3/1/2022
+Silver,Manga,Private,Mobile Payment,Chips,Ravi,Downtown,45.25,141,225.53,11/3/2022,8/28/2022
+Bronze,Gaming,Private,Mobile Payment,Soda,Revkah,Suburbia,9.06,49,296.22,12/10/2022,5/27/2022
+Bronze,Gaming,Open Booth,Credit Card,Coffee,Cassie,Downtown,22.58,30,125.85,2/13/2022,5/21/2022
+Gold,Manga,Open Booth,Credit Card,Coffee,Ricardo,Uptown,28.88,182,290.05,3/11/2022,3/12/2022
+Silver,Manga,Private,Credit Card,Tea,Glenn,Suburbia,48.98,156,98.96,11/12/2022,4/30/2022
+Bronze,Gaming,Private,Mobile Payment,Soda,Guglielma,Downtown,49.61,46,236.46,5/3/2022,7/30/2022
+Bronze,Gaming,Private,Cash,Tea,Chiquia,Uptown,26.73,136,320.11,6/21/2022,3/28/2022
+Silver,Manga,Private,Mobile Payment,Coffee,Clarinda,Uptown,31.04,227,424.67,3/23/2022,7/5/2022
+Gold,Gaming,VIP,Mobile Payment,Coffee,Ulick,Downtown,33.16,122,181.26,6/13/2022,9/26/2022
+Silver,Study,Private,Mobile Payment,Coffee,Anne-corinne,Downtown,30.92,59,481.5,8/23/2022,5/10/2022
+Gold,Gaming,VIP,Mobile Payment,Coffee,Bastian,Uptown,8.83,144,87.48,11/8/2022,9/10/2022
+Silver,Manga,VIP,Cash,Coffee,Rochester,Uptown,20.06,229,285.26,3/30/2022,11/15/2022
+Bronze,Gaming,Private,Cash,Chips,Aprilette,Downtown,32.85,123,460.66,10/23/2022,9/23/2022
+Gold,Study,Open Booth,Cash,Soda,Binky,Downtown,44.26,53,110.69,4/27/2022,8/14/2022
+Silver,Study,Open Booth,Credit Card,Tea,Jacky,Suburbia,9.48,34,252.22,4/22/2022,1/17/2022
+Gold,Manga,Open Booth,Cash,Coffee,Michal,Uptown,15.6,205,33.13,7/14/2022,2/28/2022
+Silver,Gaming,Private,Credit Card,Coffee,Elysee,Uptown,40.94,148,440.75,11/15/2022,8/14/2022
+Silver,Study,Private,Credit Card,Chips,Lyell,Downtown,11.07,22,441.39,2/6/2022,2/14/2022
+Bronze,Study,VIP,Cash,Coffee,Sibylle,Uptown,28.77,200,464.28,5/10/2022,3/7/2022
+Bronze,Gaming,VIP,Credit Card,Chips,Nadiya,Suburbia,18.19,70,150.23,4/21/2022,10/28/2022
+Gold,Gaming,Open Booth,Credit Card,Soda,Haslett,Uptown,41.48,128,409.46,5/19/2022,7/14/2022
+Silver,Study,Open Booth,Credit Card,Tea,Maggy,Uptown,43.13,162,55.65,9/8/2022,8/11/2022
+Silver,Manga,VIP,Mobile Payment,Chips,Alf,Downtown,8.71,188,119.32,2/5/2022,9/17/2022
+Bronze,Manga,Open Booth,Cash,Coffee,Myron,Suburbia,10.18,18,463.96,3/20/2022,10/27/2022
+Gold,Gaming,VIP,Mobile Payment,Soda,Felicle,Suburbia,25.43,215,238.67,5/30/2022,8/17/2022
+Gold,Study,Open Booth,Mobile Payment,Tea,Alexis,Uptown,27.29,232,236.7,4/4/2022,9/28/2022
+Gold,Manga,VIP,Credit Card,Soda,Halimeda,Suburbia,39.61,227,394.93,12/4/2022,4/3/2022
+Silver,Study,Private,Mobile Payment,Soda,Winonah,Downtown,7.15,211,387.53,3/23/2022,3/11/2022
+Bronze,Manga,Private,Mobile Payment,Chips,Nollie,Downtown,12.88,93,360.61,3/14/2022,3/22/2022
+Bronze,Study,VIP,Cash,Coffee,Diane,Downtown,45.93,154,112.48,5/25/2022,6/13/2022
+Gold,Study,Open Booth,Mobile Payment,Soda,Giorgi,Uptown,35.55,121,333.35,8/2/2022,3/24/2022
+Silver,Gaming,VIP,Mobile Payment,Coffee,Mahalia,Downtown,5.88,169,212.22,2/5/2022,1/23/2022
+Silver,Study,Private,Credit Card,Tea,Linette,Uptown,37.4,210,151.61,4/21/2022,11/2/2022
+Gold,Gaming,Private,Mobile Payment,Soda,Beniamino,Uptown,24.54,15,313.18,2/20/2022,11/14/2022
+Bronze,Manga,VIP,Cash,Soda,Moritz,Uptown,34.35,160,376.14,9/22/2022,12/1/2022
+Bronze,Manga,Private,Mobile Payment,Soda,Kingsley,Suburbia,31.88,20,452.63,8/2/2022,5/23/2022
+Silver,Gaming,VIP,Credit Card,Soda,Casey,Uptown,48.34,80,448.63,7/18/2022,3/8/2022
+Bronze,Manga,Private,Mobile Payment,Tea,Niki,Downtown,22.41,155,171.08,5/22/2022,7/7/2022
+Silver,Manga,Open Booth,Mobile Payment,Coffee,Annabel,Uptown,37.19,102,397.14,12/17/2022,6/2/2022
+Bronze,Gaming,VIP,Mobile Payment,Tea,Flori,Suburbia,25.97,149,253.08,3/8/2022,11/15/2022
+Bronze,Manga,Open Booth,Credit Card,Chips,Humfrey,Uptown,35.73,110,418.39,5/25/2022,2/22/2022
+Gold,Study,Open Booth,Credit Card,Coffee,Abbe,Suburbia,47.93,198,218.91,11/8/2022,3/13/2022
+Bronze,Manga,VIP,Cash,Tea,Graehme,Uptown,37.24,54,260.68,8/2/2022,4/20/2022
+Gold,Gaming,Private,Mobile Payment,Tea,Alfy,Downtown,36.24,177,1.14,9/5/2022,8/8/2022
+Bronze,Manga,VIP,Credit Card,Chips,Val,Downtown,21.67,98,151.14,9/3/2022,2/1/2022
+Bronze,Manga,VIP,Credit Card,Tea,Wayne,Downtown,32.92,31,211.04,2/21/2022,5/8/2022
+Bronze,Study,Open Booth,Credit Card,Tea,Ronny,Suburbia,9.53,47,247.23,6/12/2022,5/16/2022
+Gold,Study,Private,Credit Card,Soda,Tad,Suburbia,31.11,82,299.16,7/14/2022,1/11/2022
+Bronze,Gaming,VIP,Mobile Payment,Chips,Analiese,Suburbia,47.52,151,443.28,1/14/2022,7/19/2022
+Silver,Gaming,Open Booth,Credit Card,Chips,Dierdre,Uptown,40.94,39,273.8,9/22/2022,1/31/2022
+Bronze,Gaming,VIP,Credit Card,Chips,Almeria,Downtown,25.75,96,407.63,7/28/2022,2/17/2022
+Bronze,Study,VIP,Cash,Tea,Maribelle,Suburbia,14.67,182,197.76,4/25/2022,5/8/2022
+Gold,Study,VIP,Credit Card,Coffee,Dyane,Uptown,38.15,23,2.83,2/13/2022,2/2/2022
+Gold,Manga,Private,Mobile Payment,Soda,Alfreda,Suburbia,31.06,97,407.89,5/23/2022,9/18/2022
+Silver,Study,Private,Cash,Chips,Yasmeen,Downtown,10.81,141,231.71,10/23/2022,2/19/2022
+Gold,Gaming,Private,Mobile Payment,Soda,Marice,Suburbia,48.14,200,404.94,2/24/2022,11/14/2022
+Bronze,Study,Open Booth,Credit Card,Soda,Mikaela,Suburbia,27.33,54,121.11,2/20/2022,7/9/2022
+Silver,Study,Private,Credit Card,Chips,Shurlocke,Suburbia,10.33,169,366.78,8/6/2022,1/27/2022
+Bronze,Study,VIP,Mobile Payment,Chips,Jessi,Suburbia,39.32,210,361.93,9/25/2022,11/16/2022
+Silver,Gaming,Private,Mobile Payment,Chips,Nissy,Downtown,16.53,179,191.09,5/23/2022,6/11/2022
+Bronze,Study,VIP,Credit Card,Chips,Kamila,Downtown,40.28,40,228.12,9/15/2022,12/12/2022
+Bronze,Gaming,VIP,Credit Card,Tea,Kingston,Suburbia,35.4,27,248.55,2/18/2022,6/6/2022
+Gold,Manga,Private,Credit Card,Chips,Kalie,Uptown,16.64,51,114.77,6/27/2022,4/2/2022
+Gold,Manga,Open Booth,Cash,Tea,Hilde,Suburbia,32.08,120,273.7,3/3/2022,12/1/2022
+Bronze,Study,VIP,Mobile Payment,Chips,Arabel,Suburbia,39.89,188,478.61,12/14/2022,1/6/2022
+Gold,Study,Open Booth,Cash,Soda,Skipp,Uptown,14.7,92,306.34,3/5/2022,10/22/2022
+Bronze,Study,VIP,Mobile Payment,Soda,Eba,Downtown,46.66,213,127.79,6/5/2022,8/15/2022
+Silver,Manga,Private,Credit Card,Tea,Izaak,Uptown,17.02,209,118.24,6/4/2022,1/15/2022
+Bronze,Study,Open Booth,Cash,Chips,Geno,Uptown,14.91,124,391.51,11/5/2022,11/3/2022
+Bronze,Study,Open Booth,Cash,Tea,Jorie,Suburbia,24.29,102,238.4,5/9/2022,12/3/2022
+Bronze,Gaming,Private,Cash,Soda,Edita,Suburbia,37.03,26,82.03,9/15/2022,2/22/2022
+Bronze,Study,VIP,Mobile Payment,Coffee,Belinda,Downtown,24.08,199,308.58,7/14/2022,8/28/2022
+Silver,Study,VIP,Mobile Payment,Soda,Lammond,Suburbia,10.57,198,348.06,10/5/2022,1/22/2022
+Bronze,Study,VIP,Cash,Soda,Ilyse,Suburbia,14.71,162,58.58,5/24/2022,3/10/2022
+Bronze,Manga,Open Booth,Mobile Payment,Chips,Thayne,Suburbia,27.51,72,446.88,1/5/2022,4/30/2022
+Gold,Study,Private,Cash,Tea,Lemmy,Suburbia,28.43,121,390.8,4/25/2022,12/6/2022
+Bronze,Manga,VIP,Mobile Payment,Tea,Laina,Uptown,13.99,222,410.23,4/28/2022,6/13/2022
+Gold,Study,VIP,Credit Card,Chips,Seymour,Suburbia,9.29,31,443.43,9/5/2022,3/5/2022
+Gold,Gaming,VIP,Mobile Payment,Tea,Mathew,Suburbia,49.3,88,150.36,11/22/2022,1/10/2022
+Bronze,Study,VIP,Credit Card,Soda,Sheelagh,Downtown,43.52,86,208.27,10/9/2022,12/29/2022
+Gold,Study,Open Booth,Credit Card,Coffee,Sofie,Downtown,48.61,105,386.0,8/6/2022,6/4/2022
+Gold,Gaming,VIP,Mobile Payment,Coffee,Kit,Downtown,11.66,64,232.11,10/19/2022,5/3/2022
+Bronze,Gaming,Open Booth,Mobile Payment,Chips,Sergio,Uptown,23.21,59,138.6,5/17/2022,7/13/2022
+Silver,Study,VIP,Credit Card,Chips,Kore,Suburbia,31.44,226,435.93,10/18/2022,10/24/2022
+Gold,Manga,VIP,Cash,Soda,Maurits,Suburbia,21.48,146,204.16,6/20/2022,9/1/2022
+Bronze,Gaming,Open Booth,Credit Card,Chips,Jecho,Suburbia,46.57,34,364.6,7/25/2022,5/15/2022
+Bronze,Study,Private,Mobile Payment,Tea,Rickert,Suburbia,36.95,45,427.43,3/10/2022,4/11/2022
+Bronze,Study,VIP,Credit Card,Tea,Courtenay,Suburbia,7.01,199,346.05,5/17/2022,12/26/2022
+Bronze,Manga,Private,Cash,Coffee,Mervin,Uptown,12.64,126,310.88,3/25/2022,5/11/2022
+Bronze,Manga,Open Booth,Cash,Soda,Dorice,Suburbia,38.08,223,421.3,2/9/2022,7/3/2022
+Bronze,Gaming,VIP,Credit Card,Soda,Rhiamon,Downtown,33.64,191,218.25,5/3/2022,12/13/2022
+Gold,Manga,Private,Credit Card,Soda,Way,Downtown,21.76,92,343.87,12/29/2022,9/17/2022
+Bronze,Study,Private,Credit Card,Coffee,Brunhilde,Uptown,13.85,114,188.16,12/18/2022,9/16/2022
+Gold,Gaming,Private,Cash,Soda,Onofredo,Suburbia,13.03,215,163.71,9/15/2022,10/20/2022
+Bronze,Study,Open Booth,Cash,Chips,Pris,Suburbia,21.03,164,99.47,1/26/2022,10/9/2022
+Silver,Manga,VIP,Cash,Coffee,Allix,Uptown,36.67,46,138.88,1/20/2022,12/22/2022
+Silver,Study,Private,Credit Card,Soda,Holly,Uptown,31.64,84,244.43,9/6/2022,11/6/2022
+Bronze,Gaming,Private,Credit Card,Soda,Melody,Uptown,8.66,73,497.18,9/3/2022,4/22/2022
+Bronze,Manga,VIP,Cash,Chips,Olympe,Downtown,23.37,43,0.99,11/14/2022,4/24/2022
+Bronze,Gaming,Open Booth,Mobile Payment,Soda,Fionna,Suburbia,43.23,136,267.06,12/15/2022,12/3/2022
+Bronze,Manga,Private,Mobile Payment,Soda,Dario,Uptown,35.25,117,133.3,3/22/2022,12/4/2022
+Silver,Manga,Private,Mobile Payment,Tea,Valma,Downtown,19.27,64,148.28,3/31/2022,11/21/2022
+Bronze,Study,VIP,Cash,Coffee,Raymund,Suburbia,10.21,163,149.68,9/18/2022,2/26/2022
+Bronze,Gaming,Private,Cash,Soda,Sonny,Downtown,27.3,64,2.39,6/8/2022,11/10/2022
+Gold,Study,Private,Mobile Payment,Chips,Brnaby,Uptown,34.05,23,15.04,10/10/2022,8/7/2022
+Silver,Manga,Private,Mobile Payment,Soda,Devi,Uptown,26.63,180,495.22,5/20/2022,3/21/2022
+Gold,Manga,VIP,Cash,Tea,Lorinda,Uptown,41.67,106,0.32,1/17/2022,5/11/2022
+Gold,Study,VIP,Mobile Payment,Chips,Giselbert,Uptown,30.17,234,403.22,6/8/2022,10/26/2022
+Gold,Study,Open Booth,Mobile Payment,Chips,Isaiah,Downtown,5.33,55,78.99,2/6/2022,5/25/2022
+Gold,Manga,Open Booth,Mobile Payment,Tea,Sinclair,Uptown,24.54,110,76.05,9/17/2022,4/23/2022
+Bronze,Manga,Open Booth,Credit Card,Soda,Milt,Uptown,44.14,236,296.01,12/27/2022,9/24/2022
+Silver,Manga,Private,Credit Card,Coffee,Harwilll,Suburbia,41.76,145,35.4,3/10/2022,1/18/2022
+Silver,Study,Open Booth,Cash,Soda,Hedwiga,Uptown,33.41,101,195.48,12/15/2022,8/30/2022
+Bronze,Gaming,Open Booth,Mobile Payment,Tea,Blythe,Uptown,10.5,104,198.02,12/25/2022,11/29/2022
+Gold,Study,VIP,Cash,Coffee,Reynold,Suburbia,29.9,78,127.97,12/3/2022,10/11/2022
+Silver,Manga,Private,Credit Card,Coffee,Andra,Suburbia,17.45,153,218.69,10/19/2022,10/7/2022
+Silver,Manga,VIP,Credit Card,Coffee,Jaine,Suburbia,23.77,103,133.88,9/21/2022,1/7/2022
+Gold,Study,Private,Credit Card,Coffee,Carrie,Suburbia,34.65,37,290.53,4/12/2022,8/10/2022
+Silver,Manga,Open Booth,Mobile Payment,Soda,Had,Suburbia,42.94,72,120.45,6/26/2022,11/10/2022
+Gold,Gaming,Open Booth,Credit Card,Soda,Marys,Uptown,12.63,106,411.62,2/4/2022,12/13/2022
+Silver,Study,VIP,Cash,Soda,Jamill,Uptown,40.34,145,117.21,7/21/2022,5/7/2022
+Gold,Gaming,VIP,Credit Card,Tea,Teddy,Uptown,9.67,143,369.13,11/7/2022,4/16/2022
+Bronze,Study,VIP,Mobile Payment,Coffee,Eachelle,Suburbia,5.71,139,151.82,3/19/2022,9/13/2022
+Gold,Gaming,Private,Mobile Payment,Chips,Sigismundo,Uptown,20.35,123,391.62,11/7/2022,2/23/2022
+Bronze,Study,VIP,Mobile Payment,Soda,Roanne,Downtown,19.1,240,432.25,9/22/2022,3/30/2022
+Gold,Manga,Open Booth,Credit Card,Soda,Barnie,Downtown,15.61,34,51.99,1/17/2022,5/16/2022
+Bronze,Gaming,VIP,Credit Card,Soda,Trent,Downtown,17.84,209,392.84,9/28/2022,8/21/2022
+Silver,Manga,VIP,Mobile Payment,Chips,Ruben,Uptown,25.42,53,376.36,8/1/2022,5/20/2022
+Silver,Gaming,Open Booth,Credit Card,Tea,Neila,Uptown,23.42,162,266.29,7/13/2022,5/16/2022
+Silver,Gaming,VIP,Mobile Payment,Chips,Temp,Suburbia,23.49,163,198.34,9/14/2022,6/7/2022
+Silver,Manga,Private,Credit Card,Coffee,Lynn,Uptown,8.83,235,445.12,5/27/2022,10/9/2022
+Silver,Gaming,Private,Mobile Payment,Coffee,Ann,Suburbia,44.16,59,380.86,12/23/2022,11/27/2022
+Silver,Manga,Private,Cash,Coffee,Haskell,Suburbia,25.94,66,243.44,4/14/2022,10/12/2022
+Gold,Manga,VIP,Credit Card,Chips,Alys,Uptown,14.36,218,78.31,6/2/2022,1/10/2022
+Silver,Manga,VIP,Mobile Payment,Tea,Gwenny,Suburbia,26.37,171,333.48,5/31/2022,11/23/2022
+Silver,Study,VIP,Cash,Chips,Guillaume,Downtown,48.17,96,429.58,8/16/2022,5/23/2022
+Bronze,Manga,Private,Credit Card,Coffee,Benny,Uptown,30.23,190,395.32,6/12/2022,8/13/2022
+Bronze,Study,Private,Cash,Tea,Cooper,Suburbia,32.33,144,116.47,3/24/2022,12/8/2022
+Gold,Gaming,Private,Cash,Soda,Antonetta,Downtown,24.96,166,489.36,11/14/2022,1/3/2022
+Bronze,Gaming,VIP,Credit Card,Coffee,Silvia,Downtown,10.16,203,73.55,9/14/2022,7/12/2022
+Gold,Manga,VIP,Mobile Payment,Tea,Victor,Downtown,13.53,71,276.35,4/29/2022,11/27/2022
+Bronze,Gaming,Open Booth,Credit Card,Chips,Ree,Downtown,33.91,216,195.29,6/22/2022,5/5/2022
+Bronze,Gaming,VIP,Cash,Soda,Sayre,Suburbia,20.01,94,269.47,2/11/2022,8/26/2022
+Bronze,Study,VIP,Mobile Payment,Tea,Edd,Uptown,39.53,91,490.88,7/18/2022,12/21/2022
+Silver,Manga,Open Booth,Cash,Coffee,Rolland,Suburbia,19.73,112,68.03,6/27/2022,7/15/2022
+Gold,Study,Private,Credit Card,Chips,Crichton,Downtown,36.89,123,495.26,8/26/2022,12/15/2022
+Bronze,Gaming,Private,Mobile Payment,Soda,Cayla,Uptown,24.38,35,136.3,6/23/2022,7/3/2022
+Silver,Manga,Private,Mobile Payment,Chips,Bord,Suburbia,32.31,19,223.49,12/5/2022,8/6/2022
+Gold,Study,Private,Mobile Payment,Coffee,Edvard,Downtown,45.91,218,121.04,6/27/2022,12/23/2022
+Bronze,Study,VIP,Credit Card,Soda,Antonino,Uptown,43.15,61,369.38,3/6/2022,10/18/2022
+Bronze,Gaming,VIP,Credit Card,Chips,Jervis,Downtown,33.34,25,415.28,9/7/2022,5/19/2022
+Bronze,Manga,Private,Mobile Payment,Soda,Briney,Suburbia,8.44,33,197.06,4/15/2022,11/2/2022
+Gold,Study,Open Booth,Mobile Payment,Tea,Kathye,Downtown,24.38,88,148.73,12/19/2022,3/21/2022
+Bronze,Study,VIP,Mobile Payment,Soda,Ettie,Uptown,46.89,57,286.11,3/17/2022,6/29/2022
+Bronze,Study,VIP,Cash,Soda,Christy,Downtown,37.61,76,124.31,6/16/2022,3/11/2022
+Gold,Gaming,Open Booth,Mobile Payment,Tea,Zia,Suburbia,30.25,214,317.61,5/31/2022,1/5/2022
+Bronze,Study,Open Booth,Cash,Chips,Domeniga,Downtown,38.47,52,460.89,7/19/2022,9/4/2022
+Bronze,Gaming,Private,Credit Card,Tea,Bettye,Suburbia,45.15,226,286.26,3/10/2022,9/13/2022
+Bronze,Study,VIP,Credit Card,Tea,Patti,Suburbia,7.85,193,166.87,2/8/2022,4/2/2022
+Gold,Gaming,Private,Mobile Payment,Chips,Roddie,Uptown,22.98,66,409.17,8/23/2022,10/19/2022
+Silver,Manga,VIP,Mobile Payment,Tea,Weidar,Downtown,37.42,165,180.7,7/6/2022,7/17/2022
+Bronze,Study,Private,Mobile Payment,Chips,Flossi,Uptown,7.41,167,134.82,12/24/2022,8/21/2022
+Bronze,Gaming,VIP,Credit Card,Soda,Manny,Uptown,45.52,217,62.7,6/22/2022,12/8/2022
+Gold,Study,Private,Cash,Soda,Vittorio,Uptown,8.32,211,253.41,5/9/2022,11/3/2022
+Bronze,Gaming,VIP,Credit Card,Chips,Bobbie,Uptown,45.75,122,120.5,10/23/2022,3/14/2022
+Gold,Study,Open Booth,Mobile Payment,Soda,Inglebert,Downtown,36.69,185,116.58,1/7/2022,4/13/2022
+Gold,Gaming,VIP,Credit Card,Tea,Gerick,Downtown,27.65,62,139.57,5/2/2022,8/5/2022
+Silver,Manga,Open Booth,Mobile Payment,Soda,Dall,Downtown,25.86,37,85.71,2/17/2022,4/6/2022
+Bronze,Manga,Private,Credit Card,Tea,Abram,Uptown,40.3,107,101.27,4/24/2022,2/2/2022
+Gold,Study,VIP,Credit Card,Coffee,Lorrin,Suburbia,32.99,33,133.25,3/24/2022,10/29/2022
+Gold,Gaming,Open Booth,Mobile Payment,Chips,Nomi,Suburbia,30.46,193,156.28,12/13/2022,9/24/2022
+Bronze,Study,Open Booth,Cash,Chips,Timmie,Suburbia,34.79,184,90.83,6/2/2022,4/19/2022
+Bronze,Gaming,Open Booth,Credit Card,Tea,Collete,Downtown,21.26,60,205.79,6/11/2022,3/14/2022
+Gold,Study,Private,Mobile Payment,Chips,Angelo,Downtown,23.24,191,81.54,5/28/2022,4/10/2022
+Silver,Study,Private,Mobile Payment,Soda,Dorey,Uptown,11.02,88,393.04,8/23/2022,6/16/2022
+Silver,Manga,VIP,Cash,Chips,Donavon,Downtown,35.75,60,145.0,6/28/2022,4/24/2022
+Silver,Study,VIP,Cash,Soda,Maryann,Uptown,47.11,20,136.34,12/30/2022,12/20/2022
+Bronze,Gaming,Open Booth,Cash,Coffee,Morrie,Uptown,17.86,189,117.87,6/3/2022,6/17/2022
+Bronze,Gaming,Open Booth,Credit Card,Coffee,Janot,Suburbia,18.87,121,340.15,12/20/2022,9/23/2022
+Gold,Study,Private,Mobile Payment,Soda,Perrine,Uptown,42.0,216,178.42,8/15/2022,3/19/2022
+Gold,Gaming,Open Booth,Cash,Soda,Lambert,Uptown,16.81,76,252.58,4/6/2022,6/24/2022
+Bronze,Study,Open Booth,Credit Card,Tea,Ad,Uptown,30.98,97,37.71,3/28/2022,4/27/2022
+Gold,Gaming,Private,Cash,Coffee,Ethelbert,Downtown,14.97,171,180.68,5/7/2022,10/23/2022
+Gold,Study,Private,Mobile Payment,Soda,Judah,Downtown,42.33,84,159.31,5/13/2022,11/9/2022
+Bronze,Gaming,Open Booth,Cash,Chips,Benedetto,Downtown,37.79,163,404.74,7/2/2022,2/13/2022
+Gold,Manga,Open Booth,Cash,Tea,Dion,Suburbia,19.47,163,269.96,4/13/2022,8/18/2022
+Gold,Gaming,Private,Credit Card,Tea,Myrah,Suburbia,10.51,147,100.78,10/22/2022,9/13/2022
+Silver,Manga,Open Booth,Credit Card,Tea,Ellary,Downtown,36.0,197,333.83,8/24/2022,3/10/2022
+Gold,Manga,Open Booth,Cash,Coffee,Rivy,Downtown,37.11,238,60.05,5/19/2022,9/29/2022
+Gold,Study,Open Booth,Credit Card,Tea,Ronica,Uptown,11.18,212,431.7,6/8/2022,10/8/2022
+Bronze,Gaming,VIP,Cash,Chips,Christoph,Suburbia,9.8,189,218.17,6/29/2022,1/30/2022
+Silver,Study,VIP,Credit Card,Soda,Cheslie,Suburbia,26.44,55,447.12,1/7/2022,8/23/2022
+Silver,Manga,Open Booth,Cash,Tea,Teirtza,Downtown,29.66,48,344.61,9/22/2022,5/16/2022
+Silver,Gaming,Private,Mobile Payment,Soda,Franz,Suburbia,32.65,105,110.89,12/5/2022,10/7/2022
+Silver,Study,VIP,Cash,Tea,Rori,Uptown,34.51,72,382.93,3/17/2022,2/17/2022
+Silver,Manga,VIP,Mobile Payment,Coffee,Kelby,Suburbia,39.59,147,343.65,9/29/2022,1/30/2022
+Bronze,Study,VIP,Mobile Payment,Tea,Nerti,Downtown,14.73,185,307.0,3/24/2022,10/23/2022
+Gold,Gaming,VIP,Mobile Payment,Soda,Lucky,Downtown,7.86,15,248.31,1/12/2022,8/31/2022
+Bronze,Manga,Open Booth,Credit Card,Coffee,Clarinda,Downtown,31.92,207,7.44,5/12/2022,10/21/2022
+Silver,Study,VIP,Credit Card,Tea,Reinhold,Downtown,18.74,34,200.1,7/29/2022,8/20/2022
+Bronze,Manga,Open Booth,Cash,Chips,Carlie,Uptown,31.78,91,391.98,4/7/2022,7/9/2022
+Gold,Manga,Open Booth,Mobile Payment,Coffee,Harcourt,Suburbia,33.29,52,20.05,11/19/2022,5/22/2022
+Bronze,Gaming,VIP,Cash,Tea,Ericha,Uptown,32.16,188,217.12,4/26/2022,9/26/2022
+Bronze,Manga,Open Booth,Credit Card,Soda,Gail,Uptown,18.26,118,219.73,3/31/2022,8/17/2022
+Silver,Manga,Private,Cash,Tea,Lauralee,Suburbia,27.16,164,32.38,9/15/2022,9/6/2022
+Gold,Gaming,Open Booth,Cash,Tea,Seana,Suburbia,27.33,39,235.56,11/10/2022,9/3/2022
+Bronze,Manga,Open Booth,Cash,Soda,Steffen,Suburbia,6.38,82,197.6,11/10/2022,10/9/2022
+Bronze,Manga,VIP,Cash,Soda,Ellery,Downtown,10.62,54,236.77,5/19/2022,11/2/2022
+Gold,Study,Private,Cash,Tea,Kyrstin,Uptown,37.5,139,390.02,8/26/2022,10/24/2022
+Bronze,Manga,Private,Mobile Payment,Chips,Jinny,Downtown,21.89,163,46.32,7/4/2022,8/10/2022
+Gold,Gaming,Open Booth,Cash,Chips,Loreen,Uptown,34.4,186,291.87,3/8/2022,11/7/2022
+Silver,Gaming,Open Booth,Mobile Payment,Soda,Che,Suburbia,14.03,153,293.05,7/4/2022,2/26/2022
+Silver,Study,VIP,Cash,Chips,Caron,Uptown,21.24,234,344.63,11/7/2022,5/7/2022
+Gold,Study,VIP,Mobile Payment,Soda,Olly,Uptown,36.84,177,435.91,2/11/2022,11/6/2022
+Bronze,Gaming,VIP,Credit Card,Coffee,Wilton,Uptown,40.35,159,367.01,1/7/2022,11/3/2022
+Gold,Gaming,Private,Mobile Payment,Coffee,Perren,Downtown,27.72,109,66.8,9/18/2022,11/8/2022
+Silver,Study,VIP,Cash,Chips,Willis,Uptown,42.92,174,100.75,1/5/2022,4/4/2022
+Gold,Gaming,Private,Mobile Payment,Tea,Emmy,Suburbia,48.15,208,124.12,5/1/2022,3/31/2022
+Gold,Gaming,Open Booth,Mobile Payment,Tea,Zaria,Suburbia,19.45,55,3.53,7/11/2022,2/14/2022
+Silver,Gaming,VIP,Mobile Payment,Chips,Adelbert,Downtown,49.33,50,417.15,4/27/2022,4/21/2022
+Gold,Study,Private,Mobile Payment,Chips,Wilhelmine,Downtown,9.4,96,478.81,11/14/2022,1/18/2022
+Bronze,Study,VIP,Cash,Chips,Dulcia,Uptown,6.39,107,277.66,8/23/2022,5/23/2022
+Silver,Study,Open Booth,Mobile Payment,Coffee,Riordan,Uptown,49.67,88,86.3,9/22/2022,6/20/2022
+Silver,Study,VIP,Cash,Coffee,Goddart,Downtown,49.3,144,275.11,5/18/2022,10/2/2022
+Silver,Gaming,Private,Cash,Coffee,Bruis,Uptown,48.79,50,57.27,8/12/2022,11/29/2022
+Silver,Gaming,Private,Mobile Payment,Tea,Rafaela,Uptown,27.47,224,13.48,11/2/2022,2/28/2022
+Gold,Gaming,VIP,Credit Card,Tea,Yvette,Uptown,29.58,121,421.94,3/28/2022,4/8/2022
+Bronze,Gaming,Private,Cash,Tea,Chandra,Uptown,10.08,219,268.31,9/10/2022,3/14/2022
+Gold,Manga,VIP,Mobile Payment,Coffee,Laina,Suburbia,22.5,127,278.24,5/31/2022,5/23/2022
+Bronze,Gaming,Open Booth,Credit Card,Tea,Jackson,Uptown,38.58,64,266.44,7/31/2022,9/14/2022
+Gold,Study,Open Booth,Credit Card,Chips,Arri,Uptown,22.55,154,380.25,9/23/2022,8/13/2022
+Bronze,Study,VIP,Cash,Soda,Krystal,Uptown,47.84,25,201.01,12/18/2022,7/9/2022
+Silver,Manga,Private,Mobile Payment,Chips,Jedd,Downtown,26.97,197,116.31,6/17/2022,10/2/2022
+Gold,Manga,Private,Credit Card,Soda,Trudi,Downtown,46.95,189,6.32,10/18/2022,3/2/2022
+Bronze,Manga,Private,Credit Card,Chips,Ashla,Uptown,36.5,86,75.68,12/20/2022,2/13/2022
+Gold,Manga,VIP,Credit Card,Tea,Garey,Suburbia,35.97,45,11.68,10/11/2022,1/11/2022
+Gold,Gaming,VIP,Cash,Tea,Sinclair,Suburbia,39.99,205,42.97,10/5/2022,8/1/2022
+Bronze,Study,VIP,Credit Card,Soda,Mickie,Suburbia,46.04,229,169.09,6/16/2022,10/7/2022
+Bronze,Gaming,Private,Credit Card,Tea,Rori,Uptown,31.64,166,314.91,5/12/2022,12/25/2022
+Silver,Manga,Private,Cash,Coffee,Braden,Suburbia,14.56,111,138.79,3/22/2022,10/1/2022
+Silver,Study,Private,Mobile Payment,Chips,Brett,Downtown,20.9,232,206.59,7/24/2022,6/6/2022
+Silver,Manga,Private,Credit Card,Chips,Clyve,Downtown,6.65,225,216.77,1/31/2022,12/10/2022
+Gold,Study,VIP,Mobile Payment,Coffee,Dewey,Suburbia,14.11,165,130.26,11/29/2022,9/22/2022
+Silver,Gaming,Private,Credit Card,Tea,Emelda,Suburbia,49.24,91,471.42,1/14/2022,9/5/2022
+Gold,Manga,Open Booth,Credit Card,Chips,Barbabra,Downtown,47.7,91,12.41,6/10/2022,4/18/2022
+Silver,Manga,VIP,Mobile Payment,Chips,Garvin,Suburbia,39.07,102,197.38,4/4/2022,1/25/2022
+Gold,Gaming,Private,Mobile Payment,Tea,Cherry,Suburbia,25.77,21,479.42,6/11/2022,12/1/2022
+Silver,Manga,VIP,Mobile Payment,Chips,Traci,Uptown,37.67,72,316.97,11/2/2022,9/9/2022
+Gold,Gaming,VIP,Mobile Payment,Chips,Shannen,Uptown,16.81,119,447.2,2/24/2022,1/11/2022
+Gold,Study,Private,Cash,Chips,Chance,Downtown,43.32,112,26.99,4/2/2022,3/16/2022
+Gold,Study,Private,Mobile Payment,Soda,Aileen,Uptown,6.18,29,306.97,9/27/2022,7/19/2022
+Silver,Study,Open Booth,Cash,Tea,Kerrin,Uptown,9.58,90,495.4,1/15/2022,5/7/2022
+Bronze,Study,Private,Credit Card,Tea,Cherilynn,Downtown,14.39,155,433.66,2/27/2022,4/2/2022
+Silver,Study,Private,Cash,Soda,Bobbe,Downtown,18.88,84,83.2,2/6/2022,6/25/2022
+Bronze,Study,Private,Cash,Soda,Ignacio,Downtown,8.62,169,83.99,3/13/2022,8/5/2022
+Bronze,Manga,Open Booth,Cash,Chips,Rowney,Suburbia,12.83,57,431.69,5/17/2022,10/18/2022
+Silver,Gaming,Open Booth,Mobile Payment,Coffee,Brien,Suburbia,17.62,130,253.03,5/28/2022,4/1/2022
+Silver,Gaming,VIP,Cash,Coffee,Fannie,Downtown,16.93,94,203.02,11/12/2022,10/16/2022
+Gold,Manga,Open Booth,Cash,Chips,Marie-ann,Suburbia,27.56,101,24.76,12/27/2022,9/9/2022
+Silver,Gaming,VIP,Credit Card,Chips,Amanda,Uptown,32.27,133,252.73,8/7/2022,9/2/2022
+Gold,Manga,VIP,Mobile Payment,Chips,Tod,Suburbia,33.87,100,412.92,9/26/2022,6/16/2022
+Gold,Gaming,VIP,Mobile Payment,Soda,Hi,Uptown,8.89,90,363.12,5/26/2022,5/21/2022
+Silver,Study,Open Booth,Cash,Coffee,Barbra,Uptown,48.42,201,87.38,3/30/2022,9/24/2022
+Bronze,Gaming,Open Booth,Mobile Payment,Tea,Tomas,Uptown,12.4,55,312.03,8/22/2022,5/17/2022
+Silver,Manga,VIP,Credit Card,Coffee,Teri,Suburbia,33.65,223,140.44,7/10/2022,8/28/2022
+Silver,Manga,VIP,Credit Card,Chips,Cristobal,Downtown,42.54,32,197.09,3/3/2022,4/11/2022
+Gold,Gaming,Open Booth,Cash,Tea,Hesther,Suburbia,17.41,51,229.12,4/6/2022,10/18/2022
+Gold,Study,Private,Credit Card,Tea,Aubry,Suburbia,37.72,71,441.9,7/7/2022,4/24/2022
+Silver,Gaming,Open Booth,Credit Card,Coffee,Skippy,Downtown,23.36,73,139.17,7/15/2022,12/27/2022
+Bronze,Gaming,Private,Mobile Payment,Chips,Delila,Uptown,26.61,176,386.35,3/5/2022,9/18/2022
+Gold,Manga,VIP,Mobile Payment,Coffee,Honoria,Downtown,43.95,158,228.86,4/2/2022,1/5/2022
+Silver,Manga,Private,Cash,Chips,Jodi,Uptown,46.38,105,239.48,8/23/2022,4/4/2022
+Silver,Study,Open Booth,Mobile Payment,Tea,Silvie,Suburbia,26.39,174,58.37,6/24/2022,8/25/2022
+Silver,Gaming,Private,Cash,Soda,Allene,Downtown,13.12,53,273.24,9/18/2022,3/12/2022
+Silver,Gaming,Open Booth,Mobile Payment,Chips,Alain,Downtown,41.82,149,251.41,8/23/2022,1/30/2022
+Silver,Gaming,Open Booth,Credit Card,Soda,Cilka,Downtown,38.05,18,265.19,4/13/2022,1/27/2022
+Gold,Study,VIP,Cash,Tea,Javier,Downtown,10.61,102,417.91,11/8/2022,11/14/2022
+Silver,Gaming,Open Booth,Mobile Payment,Tea,Jasen,Downtown,35.1,75,222.44,9/16/2022,10/7/2022
+Bronze,Manga,Private,Credit Card,Tea,Tanner,Downtown,23.03,239,272.26,6/3/2022,9/3/2022
+Silver,Manga,Private,Cash,Tea,Rivkah,Uptown,31.95,19,475.44,8/12/2022,6/10/2022
+Silver,Gaming,Open Booth,Mobile Payment,Tea,Riley,Downtown,20.94,36,257.01,5/31/2022,8/25/2022
+Bronze,Study,VIP,Mobile Payment,Chips,Margalit,Downtown,43.8,23,24.44,12/15/2022,10/28/2022
+Bronze,Manga,Open Booth,Cash,Soda,Reba,Uptown,40.51,210,204.74,8/11/2022,5/17/2022
+Bronze,Manga,VIP,Cash,Soda,Peggy,Suburbia,49.65,199,31.75,4/22/2022,6/13/2022
+Gold,Study,Open Booth,Cash,Soda,Rem,Downtown,41.9,98,151.66,9/19/2022,3/30/2022
+Gold,Manga,Open Booth,Cash,Tea,Karim,Suburbia,6.29,132,215.33,9/28/2022,11/18/2022
+Bronze,Manga,VIP,Mobile Payment,Coffee,Ketti,Uptown,28.39,37,78.96,3/24/2022,5/18/2022
+Gold,Gaming,Open Booth,Mobile Payment,Tea,Garret,Uptown,24.27,17,484.73,4/2/2022,6/11/2022
+Silver,Manga,VIP,Cash,Chips,Leigh,Downtown,15.06,222,90.0,9/29/2022,7/5/2022
+Gold,Gaming,Open Booth,Credit Card,Coffee,Rafferty,Suburbia,6.01,235,430.62,6/3/2022,2/24/2022
+Bronze,Gaming,Private,Mobile Payment,Tea,Anastasia,Uptown,25.03,28,438.97,9/25/2022,5/30/2022
+Gold,Gaming,Private,Cash,Coffee,Ag,Uptown,39.16,141,39.47,11/28/2022,9/24/2022
+Gold,Study,VIP,Credit Card,Coffee,Minni,Suburbia,22.24,30,423.0,7/24/2022,3/5/2022
+Silver,Study,VIP,Mobile Payment,Soda,Chancey,Suburbia,46.09,180,269.71,5/14/2022,9/12/2022
+Silver,Manga,Open Booth,Mobile Payment,Coffee,Kalindi,Suburbia,40.75,83,346.23,4/17/2022,6/7/2022
+Bronze,Study,VIP,Cash,Soda,Mathilde,Suburbia,20.68,74,337.15,11/17/2022,2/13/2022
+Silver,Gaming,VIP,Credit Card,Soda,Zena,Suburbia,30.45,139,197.87,10/2/2022,3/10/2022
+Gold,Study,Open Booth,Cash,Tea,Annemarie,Suburbia,35.39,26,254.44,4/1/2022,3/15/2022
+Gold,Manga,Open Booth,Mobile Payment,Chips,Maddy,Uptown,37.91,27,139.15,1/13/2022,12/23/2022
+Silver,Study,VIP,Credit Card,Chips,Ranique,Uptown,40.59,208,204.26,3/4/2022,4/8/2022
+Gold,Gaming,Private,Mobile Payment,Soda,Maddie,Downtown,16.52,40,226.31,1/28/2022,12/6/2022
+Gold,Gaming,Private,Credit Card,Tea,Clim,Suburbia,15.59,18,172.67,8/22/2022,10/2/2022
+Bronze,Manga,Private,Cash,Chips,Shalom,Uptown,14.8,204,302.0,4/14/2022,11/28/2022
+Bronze,Gaming,VIP,Mobile Payment,Soda,Gage,Downtown,44.18,217,316.34,6/14/2022,10/31/2022
+Gold,Manga,Open Booth,Mobile Payment,Soda,Noellyn,Uptown,44.85,145,75.03,4/13/2022,11/19/2022
+Silver,Gaming,Private,Credit Card,Coffee,Keir,Downtown,25.43,191,498.14,1/4/2022,2/15/2022
+Gold,Gaming,VIP,Mobile Payment,Coffee,Kelcey,Uptown,12.16,158,233.41,12/17/2022,1/29/2022
+Bronze,Manga,VIP,Mobile Payment,Soda,Brenn,Uptown,30.15,76,48.98,1/2/2022,1/31/2022
+Bronze,Manga,VIP,Credit Card,Coffee,Leonanie,Downtown,6.59,184,466.71,12/10/2022,8/14/2022
+Silver,Study,Private,Credit Card,Coffee,Lolly,Uptown,40.77,163,189.86,12/19/2022,2/15/2022
+Gold,Study,Private,Credit Card,Soda,Elli,Suburbia,40.17,222,467.82,2/5/2022,1/4/2022
+Bronze,Manga,Open Booth,Credit Card,Tea,Archibald,Suburbia,40.36,206,243.12,11/19/2022,6/4/2022
+Gold,Gaming,Open Booth,Cash,Coffee,Darnall,Downtown,48.36,110,423.52,3/17/2022,1/10/2022
+Bronze,Study,Private,Credit Card,Chips,Vance,Suburbia,25.17,191,175.32,2/7/2022,6/14/2022
+Silver,Manga,Open Booth,Mobile Payment,Chips,Derek,Uptown,30.47,24,357.76,2/2/2022,1/22/2022
+Silver,Manga,Private,Mobile Payment,Tea,Emlyn,Downtown,43.02,64,343.47,4/12/2022,8/31/2022
+Silver,Study,Private,Credit Card,Soda,Ennis,Uptown,44.98,215,264.82,2/6/2022,12/30/2022
+Bronze,Study,Private,Mobile Payment,Tea,Sergio,Suburbia,35.27,204,224.04,8/24/2022,8/13/2022
+Gold,Manga,VIP,Mobile Payment,Chips,Immanuel,Downtown,47.95,176,196.31,3/25/2022,5/5/2022
+Silver,Gaming,Open Booth,Mobile Payment,Tea,Adora,Suburbia,16.16,62,232.63,7/8/2022,1/26/2022
+Silver,Study,Private,Cash,Tea,Murial,Downtown,13.91,120,473.57,1/19/2022,5/22/2022
+Bronze,Gaming,Private,Credit Card,Tea,Casandra,Downtown,41.24,157,85.75,3/4/2022,7/15/2022
+Silver,Study,Private,Cash,Chips,Flemming,Uptown,35.82,96,173.69,9/12/2022,1/18/2022
+Gold,Study,Private,Cash,Coffee,Cynthy,Suburbia,46.47,108,82.23,8/13/2022,7/30/2022
+Bronze,Gaming,Open Booth,Cash,Soda,Guillema,Uptown,38.14,226,184.16,6/20/2022,12/10/2022
+Silver,Manga,Private,Mobile Payment,Soda,Madelle,Downtown,21.0,21,67.66,12/24/2022,4/9/2022
+Gold,Study,VIP,Mobile Payment,Chips,Reagan,Downtown,37.93,202,420.3,12/20/2022,12/24/2022
+Bronze,Study,Open Booth,Cash,Coffee,Aeriell,Uptown,10.63,46,308.45,6/29/2022,9/10/2022
+Silver,Manga,Open Booth,Mobile Payment,Chips,Costanza,Suburbia,10.81,44,120.63,3/19/2022,6/20/2022
+Gold,Gaming,Open Booth,Cash,Soda,Yuma,Suburbia,5.78,117,250.4,4/13/2022,8/11/2022
+Gold,Manga,Private,Cash,Soda,Kaye,Suburbia,18.92,213,311.9,9/11/2022,6/23/2022
+Bronze,Manga,Private,Credit Card,Tea,Benji,Uptown,6.66,102,441.21,11/23/2022,12/11/2022
+Gold,Gaming,VIP,Mobile Payment,Chips,Manda,Uptown,25.1,221,116.42,5/5/2022,2/26/2022
+Silver,Study,VIP,Mobile Payment,Chips,Jefferson,Downtown,19.5,216,319.52,8/10/2022,2/3/2022
+Bronze,Gaming,VIP,Cash,Tea,Rina,Suburbia,26.07,19,275.87,9/1/2022,8/31/2022
+Bronze,Manga,Open Booth,Cash,Soda,Franciskus,Downtown,40.71,68,150.15,10/16/2022,8/10/2022
+Silver,Study,VIP,Credit Card,Chips,Aubrette,Suburbia,11.19,112,331.59,4/2/2022,10/2/2022
+Gold,Gaming,Private,Cash,Soda,Janelle,Uptown,38.66,115,199.68,2/5/2022,11/22/2022
+Bronze,Study,VIP,Credit Card,Soda,Anabal,Suburbia,12.53,180,486.12,7/3/2022,8/7/2022
+Gold,Manga,VIP,Cash,Soda,Judi,Uptown,27.93,136,82.34,10/8/2022,9/4/2022
+Bronze,Study,Private,Mobile Payment,Tea,Daffy,Downtown,41.66,163,311.76,11/17/2022,12/16/2022
+Gold,Study,VIP,Credit Card,Coffee,Esma,Downtown,42.26,81,345.47,8/29/2022,7/24/2022
+Bronze,Gaming,Open Booth,Mobile Payment,Chips,Tedra,Suburbia,43.45,35,314.68,7/24/2022,11/25/2022
+Silver,Manga,Private,Credit Card,Tea,Linell,Uptown,41.81,116,8.05,6/25/2022,3/25/2022
+Bronze,Gaming,VIP,Mobile Payment,Chips,Shannen,Downtown,27.75,67,175.74,8/27/2022,7/16/2022
+Bronze,Study,VIP,Mobile Payment,Chips,Mirna,Uptown,22.38,77,397.22,3/18/2022,2/25/2022
+Gold,Manga,VIP,Mobile Payment,Coffee,Susette,Downtown,49.0,229,19.74,1/29/2022,7/12/2022
+Gold,Gaming,Private,Cash,Soda,Celisse,Suburbia,40.9,21,38.34,8/2/2022,11/7/2022
+Silver,Gaming,Private,Cash,Chips,Far,Suburbia,26.09,49,151.03,4/6/2022,1/12/2022
+Bronze,Study,Private,Cash,Tea,Annaliese,Downtown,42.78,52,19.6,10/7/2022,11/8/2022
+Gold,Gaming,Private,Mobile Payment,Chips,Lonny,Uptown,17.93,87,199.95,1/11/2022,2/2/2022
+Gold,Study,VIP,Mobile Payment,Soda,Stillmann,Uptown,9.03,36,119.95,1/8/2022,11/20/2022
+Bronze,Manga,Open Booth,Cash,Coffee,Marsh,Suburbia,46.52,168,82.25,9/5/2022,5/12/2022
+Bronze,Manga,Private,Mobile Payment,Coffee,Diana,Downtown,12.68,87,330.07,3/9/2022,11/8/2022
+Bronze,Study,Open Booth,Cash,Coffee,Lela,Suburbia,46.05,92,463.47,1/10/2022,12/25/2022
+Bronze,Study,Open Booth,Mobile Payment,Tea,Leonanie,Suburbia,47.94,80,238.46,4/13/2022,2/4/2022
+Bronze,Manga,VIP,Cash,Chips,Lionello,Suburbia,36.72,217,6.93,7/12/2022,6/9/2022
+Silver,Manga,Private,Cash,Tea,Amandi,Downtown,15.76,197,452.53,10/28/2022,1/31/2022
+Gold,Gaming,Private,Mobile Payment,Chips,Dinnie,Suburbia,32.88,155,148.01,11/22/2022,9/4/2022
+Bronze,Manga,Open Booth,Mobile Payment,Coffee,Ardelle,Downtown,37.71,67,472.79,10/6/2022,10/4/2022
+Bronze,Study,Open Booth,Cash,Coffee,Orlan,Downtown,39.26,147,202.54,5/17/2022,1/29/2022
+Bronze,Study,VIP,Cash,Soda,Myranda,Suburbia,45.64,26,224.68,1/8/2022,7/15/2022
+Gold,Study,VIP,Credit Card,Soda,Alysia,Suburbia,12.58,140,315.5,11/28/2022,9/29/2022
+Bronze,Study,Private,Mobile Payment,Soda,Leonid,Suburbia,22.04,222,421.9,3/9/2022,2/12/2022
+Silver,Study,Private,Cash,Chips,Lyndy,Suburbia,21.31,70,107.36,12/7/2022,5/30/2022
+Silver,Gaming,Open Booth,Mobile Payment,Coffee,Querida,Uptown,31.2,187,144.33,3/28/2022,10/13/2022
+Silver,Study,Private,Mobile Payment,Coffee,Federico,Uptown,30.58,65,426.29,4/29/2022,7/7/2022
+Bronze,Study,VIP,Mobile Payment,Tea,Weber,Uptown,12.29,154,429.74,8/3/2022,4/15/2022
+Silver,Gaming,Private,Credit Card,Tea,Wilone,Downtown,21.42,76,228.25,7/25/2022,7/24/2022
+Silver,Gaming,VIP,Cash,Soda,Heath,Uptown,21.6,222,491.98,9/11/2022,7/1/2022
+Gold,Manga,Private,Credit Card,Coffee,Jocelyne,Uptown,48.98,27,279.66,9/25/2022,7/27/2022
+Gold,Study,Private,Mobile Payment,Soda,Bordie,Downtown,43.46,214,362.16,8/5/2022,10/2/2022
+Silver,Gaming,Open Booth,Credit Card,Tea,Irvine,Suburbia,16.05,195,213.4,5/23/2022,10/10/2022
+Silver,Study,Private,Cash,Coffee,Karina,Suburbia,30.57,119,202.83,2/23/2022,9/29/2022
+Silver,Study,Open Booth,Mobile Payment,Chips,Westleigh,Downtown,39.15,186,431.11,6/10/2022,5/19/2022
+Gold,Manga,VIP,Credit Card,Chips,Corene,Downtown,30.09,131,431.7,2/19/2022,2/18/2022
+Gold,Manga,Private,Cash,Tea,Lyssa,Downtown,49.95,171,256.75,3/25/2022,8/17/2022
+Bronze,Manga,Open Booth,Cash,Soda,Lamond,Uptown,39.85,183,191.82,4/2/2022,8/30/2022
+Bronze,Gaming,Open Booth,Mobile Payment,Chips,Sarge,Suburbia,36.39,60,389.76,5/23/2022,7/26/2022
+Silver,Gaming,Open Booth,Mobile Payment,Soda,Nicolea,Suburbia,27.84,170,26.98,9/7/2022,3/3/2022
+Gold,Manga,Private,Mobile Payment,Coffee,Woodrow,Downtown,12.83,67,370.77,6/7/2022,3/2/2022
+Gold,Study,Open Booth,Cash,Tea,Bernadine,Downtown,43.62,180,126.67,2/24/2022,10/16/2022
+Silver,Gaming,Private,Credit Card,Soda,Davy,Uptown,7.0,153,241.38,7/23/2022,6/29/2022
+Bronze,Manga,VIP,Credit Card,Chips,Kim,Suburbia,7.62,130,331.0,7/26/2022,9/18/2022
+Bronze,Manga,VIP,Mobile Payment,Coffee,Davis,Suburbia,35.88,33,123.59,5/28/2022,3/4/2022
+Silver,Gaming,Private,Credit Card,Coffee,Zechariah,Downtown,12.97,76,7.72,9/15/2022,7/9/2022
+Bronze,Gaming,VIP,Cash,Chips,Lucius,Uptown,13.03,45,136.63,7/16/2022,10/31/2022
+Bronze,Gaming,VIP,Mobile Payment,Tea,Xerxes,Uptown,16.93,169,372.3,11/16/2022,4/25/2022
+Silver,Gaming,VIP,Cash,Chips,Udale,Uptown,35.49,115,405.56,11/1/2022,3/14/2022
+Bronze,Study,VIP,Credit Card,Tea,Moyra,Downtown,44.36,205,456.31,1/8/2022,4/9/2022
+Gold,Gaming,Open Booth,Cash,Tea,Ginger,Uptown,43.15,105,20.92,9/5/2022,4/6/2022
+Silver,Gaming,VIP,Cash,Tea,Josephine,Uptown,40.03,78,382.09,7/15/2022,12/16/2022
+Silver,Manga,VIP,Credit Card,Soda,Graham,Downtown,29.7,76,218.41,6/3/2022,6/27/2022
+Gold,Gaming,Private,Credit Card,Chips,Petrina,Suburbia,18.7,56,335.47,10/6/2022,3/22/2022
+Gold,Manga,Private,Credit Card,Coffee,Claudianus,Suburbia,47.48,237,44.51,1/29/2022,4/28/2022
+Gold,Study,VIP,Cash,Tea,Evelina,Suburbia,5.28,142,57.44,9/1/2022,4/7/2022
+Gold,Manga,Private,Credit Card,Chips,Carita,Uptown,25.07,138,191.22,3/12/2022,10/29/2022
+Bronze,Manga,Private,Cash,Chips,Merry,Downtown,6.25,234,278.59,11/17/2022,2/16/2022
+Silver,Study,Private,Credit Card,Coffee,Glenda,Suburbia,46.11,92,186.7,7/31/2022,7/1/2022
+Silver,Gaming,VIP,Credit Card,Tea,Elissa,Uptown,34.75,118,227.21,3/13/2022,8/9/2022
+Gold,Gaming,Open Booth,Cash,Tea,Erminie,Suburbia,26.84,155,436.1,8/27/2022,7/15/2022
+Silver,Study,Private,Mobile Payment,Soda,Bertha,Suburbia,45.67,95,350.16,11/15/2022,1/26/2022
+Gold,Gaming,VIP,Credit Card,Tea,Ronald,Uptown,41.03,125,461.48,2/6/2022,7/19/2022
+Gold,Manga,Open Booth,Mobile Payment,Soda,Bennett,Uptown,46.92,165,299.51,1/13/2022,1/10/2022
+Silver,Gaming,Private,Mobile Payment,Chips,Vilma,Suburbia,26.96,159,136.74,8/19/2022,4/22/2022
+Bronze,Gaming,Private,Credit Card,Tea,Maye,Uptown,20.34,184,97.36,12/5/2022,12/28/2022
+Bronze,Gaming,Open Booth,Mobile Payment,Chips,Jesselyn,Uptown,19.05,34,273.58,3/24/2022,9/8/2022
+Gold,Gaming,VIP,Credit Card,Chips,Maye,Uptown,29.77,202,143.37,5/8/2022,6/15/2022
+Bronze,Manga,Open Booth,Credit Card,Tea,Tedman,Suburbia,5.95,136,471.74,4/15/2022,6/24/2022
+Silver,Study,VIP,Cash,Chips,Caria,Downtown,26.58,194,430.75,2/15/2022,7/15/2022
+Silver,Manga,VIP,Cash,Tea,Meara,Downtown,28.76,171,150.08,9/30/2022,8/31/2022
+Gold,Study,Open Booth,Mobile Payment,Chips,Kasper,Uptown,12.09,139,424.18,11/14/2022,11/3/2022
+Bronze,Manga,Private,Cash,Soda,Alberta,Uptown,20.59,120,164.77,4/24/2022,4/18/2022
+Silver,Study,VIP,Cash,Coffee,Harriette,Uptown,27.8,118,3.22,8/5/2022,4/23/2022
+Silver,Study,Private,Mobile Payment,Chips,Lilllie,Suburbia,21.28,17,254.27,3/26/2022,4/27/2022
+Bronze,Study,Open Booth,Credit Card,Coffee,Rene,Suburbia,22.68,207,444.19,8/9/2022,11/12/2022
+Bronze,Study,VIP,Cash,Coffee,Saul,Uptown,26.9,78,95.43,1/10/2022,1/30/2022
+Bronze,Gaming,Open Booth,Mobile Payment,Chips,Errol,Downtown,43.72,75,250.7,8/20/2022,10/14/2022
+Silver,Gaming,VIP,Mobile Payment,Tea,Ariella,Downtown,45.26,178,71.87,12/26/2022,8/26/2022
+Gold,Manga,VIP,Cash,Coffee,Merci,Downtown,20.49,127,371.97,2/19/2022,1/25/2022
+Gold,Study,Private,Mobile Payment,Soda,Erasmus,Suburbia,22.29,143,297.36,7/24/2022,1/26/2022
+Bronze,Manga,VIP,Credit Card,Tea,Cordy,Uptown,21.18,138,488.51,12/1/2022,7/22/2022
+Gold,Gaming,VIP,Cash,Tea,Andrus,Suburbia,16.97,82,189.72,10/18/2022,9/7/2022
+Gold,Study,Private,Cash,Soda,Stormi,Uptown,26.51,178,314.63,6/21/2022,7/14/2022
+Gold,Study,Private,Mobile Payment,Chips,Mill,Suburbia,25.09,44,93.25,9/20/2022,7/4/2022
+Gold,Gaming,Open Booth,Credit Card,Soda,Olly,Uptown,9.6,180,33.77,1/28/2022,4/24/2022
+Silver,Study,Private,Cash,Tea,Clyve,Suburbia,37.43,212,463.23,2/25/2022,9/7/2022
+Bronze,Study,Open Booth,Mobile Payment,Chips,Marissa,Uptown,45.62,105,129.48,1/11/2022,3/5/2022
+Silver,Gaming,Private,Credit Card,Chips,Juana,Uptown,44.4,173,393.42,4/30/2022,12/24/2022
+Silver,Study,Open Booth,Cash,Coffee,Brodie,Suburbia,25.65,164,6.46,2/2/2022,3/3/2022
+Bronze,Gaming,Open Booth,Cash,Soda,Guenna,Suburbia,12.0,38,11.32,1/2/2022,7/17/2022
+Bronze,Gaming,Open Booth,Mobile Payment,Soda,Regan,Downtown,43.24,60,187.64,5/19/2022,1/2/2022
+Gold,Gaming,Private,Cash,Chips,Bondie,Uptown,16.36,94,464.3,12/10/2022,2/22/2022
+Gold,Study,Private,Mobile Payment,Coffee,Ailey,Suburbia,48.69,31,211.46,2/1/2022,5/19/2022
+Bronze,Study,Private,Cash,Tea,Josselyn,Uptown,34.02,110,12.24,10/7/2022,5/4/2022
+Gold,Gaming,VIP,Cash,Tea,Van,Uptown,17.51,206,242.72,7/19/2022,7/15/2022
+Silver,Gaming,VIP,Cash,Soda,Krystal,Suburbia,27.59,25,251.95,7/13/2022,7/28/2022
+Bronze,Gaming,Private,Mobile Payment,Tea,Siobhan,Uptown,16.15,154,357.92,3/16/2022,7/5/2022
+Bronze,Study,Open Booth,Cash,Chips,Sharline,Suburbia,17.31,185,477.94,4/26/2022,1/29/2022
+Gold,Study,Open Booth,Mobile Payment,Soda,Pammie,Uptown,9.51,55,312.58,2/10/2022,8/28/2022
+Silver,Manga,Open Booth,Cash,Soda,Nickolai,Downtown,5.69,195,498.55,11/18/2022,4/12/2022
+Silver,Study,Open Booth,Credit Card,Tea,Sauncho,Downtown,17.91,112,197.15,3/31/2022,7/10/2022
+Bronze,Manga,Private,Cash,Soda,Shandie,Downtown,39.45,213,64.17,9/24/2022,11/13/2022
+Gold,Study,Private,Credit Card,Soda,Zuzana,Uptown,11.24,85,460.81,9/2/2022,4/24/2022
+Silver,Study,VIP,Credit Card,Tea,Domingo,Uptown,46.88,158,342.0,7/13/2022,4/8/2022
+Bronze,Study,Private,Cash,Chips,Wiatt,Suburbia,36.93,160,144.19,8/21/2022,11/10/2022
+Bronze,Gaming,Open Booth,Cash,Coffee,Arabella,Suburbia,14.29,40,208.63,6/23/2022,2/20/2022
+Silver,Gaming,Open Booth,Cash,Coffee,Carina,Suburbia,42.0,157,400.26,12/19/2022,2/27/2022
+Bronze,Study,Open Booth,Cash,Soda,Mylo,Uptown,8.74,199,84.59,2/26/2022,1/2/2022
+Bronze,Study,Private,Credit Card,Coffee,Lovell,Downtown,34.78,47,196.72,8/16/2022,2/9/2022
+Silver,Study,VIP,Cash,Chips,Lenka,Suburbia,39.44,140,234.6,9/14/2022,9/16/2022
+Bronze,Study,Private,Credit Card,Chips,Cullen,Uptown,45.42,127,16.31,3/21/2022,5/12/2022
+Gold,Gaming,VIP,Mobile Payment,Chips,Basilio,Uptown,41.54,152,417.01,11/12/2022,4/6/2022
+Silver,Study,Private,Cash,Tea,Cristen,Downtown,30.59,52,299.21,11/18/2022,5/18/2022
+Gold,Gaming,Private,Cash,Chips,Allistir,Suburbia,26.77,235,311.72,8/18/2022,1/5/2022
+Bronze,Study,VIP,Cash,Chips,Roshelle,Uptown,41.3,62,80.21,6/4/2022,10/20/2022
+Bronze,Manga,VIP,Mobile Payment,Chips,Abelard,Downtown,20.29,181,148.95,9/22/2022,5/15/2022
+Bronze,Gaming,Open Booth,Mobile Payment,Coffee,Gwenette,Uptown,8.85,199,67.19,4/27/2022,2/20/2022
+Gold,Study,Private,Mobile Payment,Coffee,Ronni,Suburbia,6.27,167,120.58,4/6/2022,2/22/2022
+Gold,Manga,VIP,Cash,Chips,Katerine,Uptown,32.01,88,328.16,3/26/2022,7/1/2022
+Silver,Manga,Private,Credit Card,Chips,Law,Suburbia,45.12,87,188.26,5/13/2022,1/23/2022
+Silver,Manga,VIP,Cash,Coffee,Myer,Suburbia,25.01,193,372.06,7/29/2022,5/20/2022
+Bronze,Gaming,VIP,Credit Card,Tea,Kissiah,Downtown,15.24,184,275.73,11/27/2022,8/21/2022
+Bronze,Gaming,VIP,Cash,Tea,Filmer,Uptown,21.87,115,422.69,11/9/2022,10/13/2022
+Bronze,Manga,VIP,Credit Card,Coffee,Robyn,Suburbia,7.36,226,336.98,10/27/2022,4/10/2022
+Bronze,Study,Open Booth,Cash,Coffee,Gabey,Downtown,26.58,105,4.12,10/4/2022,10/1/2022
+Gold,Gaming,Open Booth,Credit Card,Chips,Hollyanne,Uptown,41.99,157,280.37,11/15/2022,5/2/2022
+Gold,Manga,Open Booth,Cash,Coffee,Burch,Downtown,31.57,75,265.98,10/20/2022,11/25/2022
+Silver,Gaming,Open Booth,Cash,Soda,Lyman,Uptown,24.3,172,69.05,9/14/2022,8/31/2022
+Silver,Gaming,Open Booth,Cash,Soda,Letta,Uptown,38.27,29,331.14,3/25/2022,11/17/2022
+Gold,Gaming,VIP,Credit Card,Coffee,Tirrell,Uptown,42.49,208,102.87,2/21/2022,10/10/2022
+Bronze,Gaming,Private,Mobile Payment,Soda,Lilias,Downtown,14.81,60,454.8,11/20/2022,1/12/2022
+Silver,Study,Open Booth,Credit Card,Chips,Claiborne,Uptown,7.18,101,334.96,4/8/2022,5/30/2022
+Gold,Manga,VIP,Mobile Payment,Coffee,Karie,Uptown,36.88,156,53.82,3/27/2022,5/24/2022
+Bronze,Manga,Private,Cash,Chips,Salaidh,Suburbia,9.03,98,109.66,4/13/2022,9/23/2022
+Gold,Manga,Private,Mobile Payment,Tea,Joy,Uptown,37.79,201,377.38,3/7/2022,2/8/2022
+Silver,Manga,VIP,Credit Card,Chips,Drusi,Downtown,20.59,206,125.47,12/4/2022,5/7/2022
+Bronze,Gaming,Open Booth,Credit Card,Coffee,Etty,Uptown,46.19,197,287.51,2/20/2022,7/16/2022
+Silver,Study,Open Booth,Credit Card,Tea,Lita,Suburbia,39.44,124,59.8,12/6/2022,1/12/2022
+Silver,Gaming,VIP,Mobile Payment,Soda,Cati,Suburbia,46.72,150,260.0,7/13/2022,1/17/2022
+Silver,Manga,Private,Credit Card,Tea,Obed,Downtown,6.33,132,234.47,4/6/2022,12/23/2022
+Silver,Study,VIP,Credit Card,Soda,Oralia,Suburbia,18.16,169,16.28,2/5/2022,3/4/2022
+Silver,Gaming,VIP,Mobile Payment,Soda,Marrilee,Suburbia,33.12,129,245.27,9/2/2022,3/24/2022
+Bronze,Study,Private,Credit Card,Coffee,Ronna,Uptown,15.51,68,410.23,2/11/2022,9/6/2022
+Gold,Gaming,Open Booth,Mobile Payment,Tea,Stacee,Suburbia,25.5,153,498.66,4/21/2022,3/1/2022
+Gold,Manga,VIP,Credit Card,Coffee,Emmerich,Suburbia,31.8,141,220.05,11/2/2022,6/21/2022
+Gold,Manga,VIP,Cash,Coffee,Ermengarde,Uptown,21.57,121,361.46,3/14/2022,9/16/2022
+Gold,Gaming,VIP,Mobile Payment,Soda,Alfredo,Suburbia,16.07,131,395.13,4/23/2022,12/10/2022
+Silver,Gaming,VIP,Credit Card,Coffee,Reidar,Downtown,21.28,95,353.17,5/3/2022,1/14/2022
+Bronze,Manga,VIP,Cash,Coffee,Doralia,Suburbia,25.72,97,389.26,4/13/2022,10/11/2022
+Silver,Manga,Private,Mobile Payment,Tea,Harley,Suburbia,49.19,141,422.75,3/1/2022,6/28/2022
+Silver,Gaming,Private,Mobile Payment,Soda,Hermie,Suburbia,18.19,186,59.29,10/28/2022,10/21/2022
+Gold,Study,Private,Credit Card,Soda,Papagena,Suburbia,24.42,84,38.33,5/1/2022,12/9/2022
+Gold,Manga,Private,Credit Card,Coffee,Thaine,Downtown,17.27,170,385.7,1/28/2022,9/3/2022
+Bronze,Manga,Private,Cash,Chips,Nat,Downtown,13.7,142,18.22,9/16/2022,4/30/2022
+Gold,Manga,VIP,Cash,Tea,Worth,Uptown,25.12,228,294.86,6/19/2022,1/8/2022
+Silver,Manga,Open Booth,Mobile Payment,Chips,Kalina,Downtown,7.38,51,115.78,9/5/2022,11/23/2022
+Bronze,Manga,VIP,Cash,Tea,Georgina,Uptown,35.16,110,71.11,1/15/2022,5/25/2022
+Bronze,Study,Open Booth,Credit Card,Soda,Eula,Suburbia,17.93,124,446.75,9/22/2022,1/22/2022
+Gold,Manga,Private,Mobile Payment,Chips,Mendie,Suburbia,14.63,116,330.05,5/9/2022,12/23/2022
+Silver,Gaming,Private,Credit Card,Chips,Casi,Downtown,8.02,131,461.16,3/3/2022,12/1/2022
+Silver,Gaming,Private,Cash,Coffee,Janeen,Suburbia,37.63,96,229.81,5/11/2022,12/14/2022
+Bronze,Study,VIP,Cash,Chips,Gilda,Uptown,25.09,35,66.94,4/3/2022,3/9/2022
+Bronze,Manga,VIP,Cash,Tea,Chrissie,Uptown,16.08,155,51.16,12/22/2022,5/14/2022
+Silver,Gaming,Open Booth,Mobile Payment,Coffee,Mitch,Suburbia,21.04,127,468.78,7/28/2022,1/29/2022
+Gold,Gaming,Open Booth,Cash,Soda,Barnie,Uptown,19.44,236,323.96,1/8/2022,3/18/2022
+Bronze,Study,Private,Mobile Payment,Chips,Al,Downtown,27.59,96,4.26,8/25/2022,8/9/2022
+Gold,Manga,VIP,Mobile Payment,Soda,Tam,Uptown,34.4,40,179.24,3/8/2022,2/12/2022
+Bronze,Gaming,Open Booth,Cash,Tea,Rahal,Suburbia,19.08,97,110.81,10/8/2022,9/1/2022
+Bronze,Study,VIP,Credit Card,Chips,Tricia,Downtown,25.62,201,343.84,11/21/2022,8/28/2022
+Bronze,Gaming,Open Booth,Cash,Coffee,Beitris,Uptown,29.78,187,483.6,12/6/2022,7/19/2022
+Bronze,Study,Private,Credit Card,Coffee,Timotheus,Uptown,27.54,229,173.63,12/27/2022,2/5/2022
+Silver,Manga,VIP,Credit Card,Tea,Minna,Suburbia,33.37,201,320.29,10/27/2022,2/3/2022
+Bronze,Manga,VIP,Credit Card,Soda,Andrus,Uptown,9.04,164,473.36,7/12/2022,4/6/2022
+Bronze,Study,Private,Cash,Coffee,Persis,Downtown,9.43,99,316.76,12/9/2022,4/3/2022
+Gold,Study,Private,Cash,Soda,Sunny,Suburbia,7.06,170,411.14,2/3/2022,7/20/2022
+Bronze,Manga,VIP,Mobile Payment,Soda,Marnie,Suburbia,7.18,203,396.37,1/23/2022,5/21/2022
+Gold,Study,VIP,Credit Card,Soda,Bobby,Suburbia,42.75,203,121.38,3/7/2022,5/25/2022
+Silver,Gaming,VIP,Cash,Chips,Doralynn,Downtown,48.9,17,406.5,11/27/2022,9/24/2022
+Gold,Gaming,VIP,Credit Card,Chips,Emilio,Downtown,46.84,206,88.42,1/13/2022,8/1/2022
+Gold,Study,Open Booth,Mobile Payment,Soda,Laurel,Suburbia,33.29,82,248.83,5/17/2022,8/3/2022
+Bronze,Manga,VIP,Cash,Soda,Gan,Suburbia,41.97,93,173.81,10/30/2022,8/2/2022
+Gold,Manga,Open Booth,Cash,Chips,Perrine,Uptown,45.99,101,474.68,5/11/2022,3/20/2022
+Gold,Study,Private,Mobile Payment,Tea,Mandel,Suburbia,46.03,201,369.92,12/9/2022,5/23/2022
+Silver,Gaming,VIP,Cash,Tea,Alexandre,Uptown,12.02,220,418.42,2/1/2022,9/16/2022
+Silver,Manga,Private,Cash,Coffee,Mommy,Downtown,15.7,119,120.38,10/7/2022,10/5/2022
+Silver,Study,Open Booth,Cash,Coffee,Livvie,Uptown,21.83,108,174.13,2/4/2022,4/9/2022
+Silver,Study,VIP,Credit Card,Chips,Alecia,Uptown,27.09,60,64.36,7/14/2022,4/25/2022
+Silver,Manga,Open Booth,Mobile Payment,Coffee,Damian,Suburbia,33.55,50,192.26,10/20/2022,1/15/2022
+Gold,Study,Open Booth,Credit Card,Tea,See,Downtown,46.32,17,24.94,1/25/2022,3/19/2022
+Gold,Manga,VIP,Cash,Coffee,Fifi,Suburbia,48.59,17,258.61,11/11/2022,8/15/2022
+Gold,Gaming,VIP,Cash,Tea,Towney,Suburbia,47.05,92,302.79,4/22/2022,3/2/2022
+Silver,Gaming,Private,Cash,Soda,Nicolas,Downtown,6.85,154,282.2,8/28/2022,9/1/2022
+Gold,Manga,Private,Cash,Tea,Pietra,Suburbia,35.45,211,19.7,10/4/2022,4/17/2022
+Gold,Manga,Open Booth,Cash,Chips,Howey,Uptown,30.46,35,178.66,3/27/2022,11/21/2022
+Gold,Gaming,VIP,Mobile Payment,Chips,Bunni,Suburbia,46.74,81,267.11,1/14/2022,12/1/2022
+Gold,Gaming,Private,Credit Card,Coffee,Yehudit,Uptown,16.82,55,474.22,5/21/2022,2/20/2022
+Silver,Study,Open Booth,Credit Card,Coffee,Lemuel,Downtown,6.99,160,497.77,6/7/2022,2/6/2022
+Bronze,Manga,VIP,Credit Card,Soda,Modestia,Suburbia,42.48,179,272.14,2/21/2022,8/17/2022
+Gold,Gaming,Private,Cash,Tea,Perle,Downtown,24.69,96,291.01,3/27/2022,4/22/2022
+Bronze,Study,VIP,Cash,Coffee,Bernie,Downtown,6.0,221,252.06,10/30/2022,9/15/2022
+Silver,Study,VIP,Cash,Tea,Innis,Downtown,21.01,124,247.27,4/21/2022,11/23/2022
+Gold,Study,Open Booth,Cash,Chips,Ludovico,Uptown,10.68,148,359.44,5/6/2022,4/21/2022
+Bronze,Gaming,Private,Cash,Chips,Lari,Downtown,6.1,192,124.44,2/17/2022,2/20/2022
+Gold,Manga,Open Booth,Credit Card,Chips,Mella,Uptown,43.35,67,305.01,6/4/2022,3/24/2022
+Gold,Study,VIP,Credit Card,Soda,Arney,Uptown,40.59,112,11.83,11/13/2022,5/19/2022
+Silver,Gaming,Open Booth,Cash,Chips,Wendell,Suburbia,44.99,161,341.1,12/27/2022,4/15/2022
+Silver,Manga,VIP,Mobile Payment,Chips,Chane,Suburbia,28.62,50,70.76,8/17/2022,6/4/2022
+Silver,Manga,Open Booth,Credit Card,Coffee,Sheppard,Downtown,9.59,76,166.6,8/21/2022,2/11/2022
+Gold,Gaming,VIP,Cash,Coffee,Robbie,Uptown,37.86,123,297.78,5/11/2022,1/19/2022
+Bronze,Gaming,Open Booth,Mobile Payment,Coffee,Sonya,Uptown,23.84,228,148.22,5/27/2022,12/20/2022
+Silver,Study,Private,Credit Card,Coffee,Derby,Suburbia,32.0,71,182.85,9/14/2022,1/5/2022
+Gold,Gaming,Private,Credit Card,Chips,Janela,Downtown,17.46,70,108.34,5/1/2022,4/11/2022
+Bronze,Manga,Private,Cash,Soda,Shaun,Downtown,47.79,169,237.98,4/26/2022,3/29/2022
+Gold,Study,Private,Credit Card,Tea,Celinda,Suburbia,42.38,20,446.99,8/26/2022,7/24/2022
+Bronze,Gaming,VIP,Credit Card,Chips,Rodger,Uptown,47.1,103,385.59,2/21/2022,4/15/2022
+Bronze,Study,VIP,Mobile Payment,Chips,Lind,Suburbia,32.84,73,58.4,11/23/2022,9/25/2022
+Bronze,Manga,VIP,Cash,Chips,Angelico,Uptown,30.47,231,108.45,1/13/2022,6/27/2022
+Gold,Study,VIP,Credit Card,Coffee,Annemarie,Uptown,15.12,218,195.45,10/7/2022,7/25/2022
+Gold,Gaming,Open Booth,Mobile Payment,Soda,Worth,Downtown,23.02,20,480.97,6/28/2022,2/14/2022
+Bronze,Study,VIP,Credit Card,Coffee,Matti,Uptown,25.98,104,367.06,2/13/2022,12/26/2022
+Silver,Manga,VIP,Credit Card,Coffee,Luelle,Uptown,26.11,226,374.1,9/22/2022,6/15/2022
+Gold,Manga,Private,Cash,Soda,Joey,Uptown,7.4,237,184.48,11/8/2022,2/15/2022
+Bronze,Manga,Private,Cash,Soda,Maurizia,Uptown,22.35,118,51.7,2/13/2022,1/20/2022
+Bronze,Gaming,Open Booth,Cash,Chips,Leesa,Uptown,38.6,39,21.26,2/20/2022,2/22/2022
+Bronze,Gaming,Open Booth,Cash,Coffee,Linzy,Downtown,45.14,84,249.22,10/15/2022,12/17/2022
+Gold,Manga,Private,Mobile Payment,Coffee,Gary,Suburbia,40.24,195,93.87,6/19/2022,2/27/2022
+Gold,Study,VIP,Mobile Payment,Chips,Gladi,Downtown,34.61,98,355.5,1/13/2022,10/4/2022
+Bronze,Gaming,Private,Cash,Tea,Orv,Uptown,47.88,190,378.27,2/6/2022,4/19/2022
+Bronze,Gaming,VIP,Credit Card,Coffee,Norina,Downtown,11.85,22,334.0,12/9/2022,4/24/2022
+Gold,Gaming,Open Booth,Credit Card,Chips,Lori,Suburbia,22.38,56,332.76,4/2/2022,1/12/2022
+Gold,Manga,Open Booth,Cash,Soda,Jess,Uptown,47.47,170,260.31,2/28/2022,10/1/2022
+Silver,Gaming,Open Booth,Credit Card,Chips,Flossi,Suburbia,27.32,100,496.02,12/25/2022,10/14/2022
+Silver,Study,Open Booth,Credit Card,Coffee,Shelby,Uptown,35.25,89,109.65,1/24/2022,4/12/2022
+Gold,Gaming,Private,Cash,Coffee,Marybelle,Suburbia,22.79,166,171.12,1/11/2022,9/12/2022
+Silver,Study,Open Booth,Mobile Payment,Soda,Nicole,Downtown,37.07,196,274.49,3/16/2022,10/31/2022
+Silver,Study,Open Booth,Mobile Payment,Tea,Bessy,Suburbia,30.7,222,169.03,6/24/2022,5/4/2022
+Gold,Study,VIP,Cash,Soda,Franny,Downtown,34.81,140,1.85,12/9/2022,5/15/2022
+Gold,Study,VIP,Cash,Tea,Ariel,Downtown,26.9,233,12.06,9/14/2022,1/3/2022
+Gold,Study,Open Booth,Credit Card,Soda,Pierrette,Suburbia,12.69,166,272.92,7/20/2022,7/13/2022
+Silver,Gaming,Open Booth,Cash,Chips,Portia,Suburbia,16.71,186,184.0,11/10/2022,12/27/2022
+Silver,Study,VIP,Cash,Coffee,Leonidas,Suburbia,42.79,19,438.26,2/5/2022,12/20/2022
+Silver,Manga,VIP,Credit Card,Tea,Collin,Downtown,20.97,47,114.09,8/11/2022,8/9/2022
+Gold,Gaming,Private,Credit Card,Chips,Bessy,Downtown,35.49,231,283.57,7/23/2022,5/1/2022
+Gold,Manga,VIP,Credit Card,Tea,Pearl,Downtown,48.16,42,56.13,8/11/2022,11/7/2022
+Gold,Gaming,VIP,Mobile Payment,Tea,Aldis,Suburbia,5.72,28,139.8,8/14/2022,12/15/2022
+Gold,Manga,Private,Mobile Payment,Soda,Donnie,Downtown,32.57,75,87.34,7/17/2022,10/27/2022
+Gold,Gaming,Private,Credit Card,Coffee,Anett,Suburbia,12.29,71,195.78,8/28/2022,6/11/2022
+Gold,Gaming,VIP,Cash,Soda,Caye,Uptown,39.32,15,102.2,12/26/2022,7/29/2022
+Bronze,Gaming,VIP,Credit Card,Tea,Katy,Suburbia,11.0,145,399.46,2/5/2022,12/27/2022
+Gold,Gaming,Private,Mobile Payment,Tea,Lyn,Suburbia,38.23,50,383.45,6/27/2022,4/25/2022
+Bronze,Gaming,VIP,Cash,Tea,Ellette,Uptown,21.29,66,313.14,5/5/2022,1/24/2022
+Gold,Manga,Private,Mobile Payment,Coffee,Colette,Uptown,21.31,146,341.69,8/5/2022,3/8/2022
+Silver,Manga,Open Booth,Credit Card,Soda,Jason,Suburbia,44.35,175,47.74,3/30/2022,3/5/2022
+Gold,Gaming,Private,Cash,Coffee,Allin,Uptown,37.08,237,270.89,5/28/2022,1/27/2022
+Silver,Study,VIP,Credit Card,Tea,Lenette,Downtown,5.62,176,429.65,6/4/2022,5/19/2022
+Gold,Manga,VIP,Cash,Chips,Leeland,Uptown,5.74,27,0.46,6/28/2022,7/23/2022
+Gold,Gaming,Open Booth,Cash,Chips,Charmane,Uptown,10.5,70,381.13,1/6/2022,5/28/2022
+Silver,Manga,Private,Credit Card,Chips,Charil,Uptown,5.95,28,306.31,1/15/2022,10/13/2022
+Gold,Gaming,Private,Cash,Chips,Christi,Downtown,45.49,61,408.31,11/19/2022,1/14/2022
+Silver,Study,VIP,Cash,Soda,Babita,Suburbia,5.0,238,352.42,2/22/2022,3/2/2022
+Silver,Study,VIP,Cash,Soda,Willetta,Downtown,37.19,230,178.22,11/13/2022,9/12/2022
+Gold,Manga,VIP,Mobile Payment,Soda,Esteban,Suburbia,9.76,38,407.32,4/13/2022,12/3/2022
+Bronze,Manga,Open Booth,Cash,Chips,Nonah,Suburbia,7.03,35,196.68,2/24/2022,9/2/2022
+Bronze,Gaming,VIP,Credit Card,Soda,Hermann,Downtown,21.97,24,116.67,12/19/2022,4/11/2022
+Silver,Manga,Private,Cash,Chips,Agna,Downtown,19.88,133,461.22,5/3/2022,6/29/2022
+Silver,Study,Private,Mobile Payment,Tea,Jorgan,Uptown,43.33,131,206.48,9/6/2022,5/22/2022
+Gold,Manga,Private,Mobile Payment,Chips,Flore,Suburbia,33.48,147,389.79,6/1/2022,4/15/2022
+Silver,Study,Private,Mobile Payment,Tea,Amble,Uptown,48.24,65,6.58,10/27/2022,9/16/2022
+Silver,Manga,Private,Cash,Coffee,Ed,Uptown,17.18,75,451.42,5/26/2022,2/11/2022
+Gold,Manga,VIP,Credit Card,Soda,Constantine,Suburbia,35.39,106,285.18,8/28/2022,10/12/2022
+Silver,Manga,Private,Cash,Coffee,Gilli,Downtown,13.52,209,363.36,3/6/2022,10/26/2022
